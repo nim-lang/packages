@@ -43144,5 +43144,19 @@
     "description": "Static BearSSL TLS, tiered OS/embedded CA trust store, Sans-I/O engine, HTTP fetch, C-ABI, and readable TLS errors for Nim",
     "license": "MIT",
     "web": "https://github.com/cryogenicdeadfrost/nimtls"
+  },
+  {
+    "name": "personalized_song_gift",
+    "url": "https://gitlab.com/daniel7dat/personalized-song-gift-sdks",
+    "method": "git",
+    "tags": [
+      "music",
+      "audio",
+      "song",
+      "gift"
+    ],
+    "description": "A personalized song gift with their name in the chorus, written from your story. Brief validator and create URL builder for personalized-song-gift.com.",
+    "license": "MIT",
+    "web": "https://personalized-song-gift.com/"
   }
 ]
