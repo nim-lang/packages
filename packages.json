@@ -43158,5 +43158,20 @@
     "description": "A personalized song gift with their name in the chorus, written from your story. Brief validator and create URL builder for personalized-song-gift.com.",
     "license": "MIT",
     "web": "https://personalized-song-gift.com/"
+  },
+  {
+    "name": "refresher",
+    "url": "https://gitlab.com/aceoflaguna/refresher.git",
+    "method": "git",
+    "tags": [
+      "scheduler",
+      "task",
+      "job",
+      "background"
+    ],
+    "description": "Background jobs for Nim 2, inspired by .NET's Hangfire. Supports PostgreSQL, MySQL/MariaDB or in-memory with a web dashboard",
+    "license": "MIT",
+    "web": "https://gitlab.com/aceoflaguna/refresher",
+    "doc": "https://gitlab.com/aceoflaguna/refresher/-/blob/main/DOCS.md"
   }
 ]
