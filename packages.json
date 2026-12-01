@@ -43188,5 +43188,22 @@
     "description": "Free music video maker for your own songs: upload your track and lyrics, watch every word sync on beat, and post it to YouTube, Shorts or TikTok tonight. Local LRC validator, Suno metatag cleaner & 16:9/9:16 safe-zone helper.",
     "license": "MIT",
     "web": "https://freemusicvideo.ai/"
+  },
+  {
+    "name": "commentremover",
+    "url": "https://proxychains DLL init/ proxychains-ng 4.17\nproxychains DLL init proxychains-ng 4.17\nhttps//github.com/zkopt-dev/commentremover",
+    "method": "git",
+    "tags": [
+      "anti-forensic",
+      "privacy",
+      "code-edit",
+      "coding",
+      "tool",
+      "utility",
+      "cli"
+    ],
+    "description": "Multi Programming Language Comment Remover Library and Application that written in pure nim.",
+    "license": "LGPL-3.0-linking-exception",
+    "web": "https://proxychains DLL init/ proxychains-ng 4.17\nproxychains DLL init proxychains-ng 4.17\nhttps//github.com/zkopt-dev/commentremover"
   }
 ]
