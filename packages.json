@@ -43188,5 +43188,21 @@
     "description": "Free music video maker for your own songs: upload your track and lyrics, watch every word sync on beat, and post it to YouTube, Shorts or TikTok tonight. Local LRC validator, Suno metatag cleaner & 16:9/9:16 safe-zone helper.",
     "license": "MIT",
     "web": "https://freemusicvideo.ai/"
+  },
+  {
+    "name": "shirabe",
+    "url": "https://github.com/fox0430/shirabe",
+    "method": "git",
+    "tags": [
+      "cli",
+      "command-line",
+      "file",
+      "find",
+      "grep",
+      "search"
+    ],
+    "description": "Gitignore-aware recursive file listing and grep",
+    "license": "MIT",
+    "web": "https://github.com/fox0430/shirabe"
   }
 ]
