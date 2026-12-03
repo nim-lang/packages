@@ -10811,7 +10811,8 @@
     ],
     "description": "Python interpreter implemented in Nim, supporting JS backends",
     "license": "MIT",
-    "web": "https://nimpylib.org"
+    "web": "https://play.nimpylib.org",
+    "doc": "https://npython.nimpylib.org"
   },
   {
     "name": "pyrepr",
@@ -10826,7 +10827,69 @@
     ],
     "description": "Python-like repr, ascii, hex/oct/bin, ...",
     "license": "MIT",
-    "web": "https://pyrepr.nimpylib.org"
+    "web": "https://github.com/nimpylib/pyrepr",
+    "doc": "https://pyrepr.nimpylib.org"
+  },
+  {
+    "name": "autoconf_sugars",
+    "url": "https://github.com/nimpylib/autoconf_sugars",
+    "method": "git",
+    "tags": [
+      "library",
+      "ffi",
+      "interop",
+      "interoperability",
+      "macros"
+    ],
+    "description": "sugars allowing to write autoconf functions in Nim; e.g. inspect if a C func exist",
+    "license": "MIT",
+    "web": "https://github.com/nimpylib/autoconf_sugars",
+    "doc": "https://autoconf-sugars.nimpylib.org"
+  },
+  {
+    "name": "handy_sugars",
+    "url": "https://github.com/nimpylib/handy_sugars",
+    "method": "git",
+    "tags": [
+      "library",
+      "pure",
+      "macros"
+    ],
+    "description": "handy syntax sugars like `impExp`",
+    "license": "MIT",
+    "web": "https://github.com/nimpylib/handy_sugars",
+    "doc": "https://handy-sugars.nimpylib.org"
+  },
+  {
+    "name": "jsbuiltins",
+    "url": "https://github.com/nimpylib/jsbuiltins",
+    "method": "git",
+    "tags": [
+      "library",
+      "utils",
+      "js",
+      "javascript"
+    ],
+    "description": "extending of std/jsffi; import js types and ffi",
+    "license": "MIT",
+    "web": "https://github.com/nimpylib/jsbuiltins",
+    "doc": "https://jsbuiltins.nimpylib.org"
+  },
+  {
+    "name": "nimpatch",
+    "url": "https://github.com/nimpylib/nimpatch",
+    "method": "git",
+    "tags": [
+      "library",
+      "ffi",
+      "interop",
+      "interoperability",
+      "macros"
+    ],
+    "description": "patches for older versions of Nim (bug fixer)",
+    "license": "MIT",
+    "web": "https://github.com/nimpylib/nimpatch",
+    "doc": "https://nimpatch.nimpylib.org"
   },
   {
     "name": "wasm_backend",
@@ -10840,11 +10903,12 @@
     ],
     "description": "utils to support compiling Nim to WASM target",
     "license": "MIT",
-    "web": "https://wasm-backend.nimpylib.org"
+    "web": "https://github.com/nimpylib/wasm_backend",
+    "doc": "https://wasm-backend.nimpylib.org"
   },
   {
     "name": "wasm-minimal-protocol",
-    "url": "https://github.com/nimpylib/wasm-minimal-protocol",
+    "url": "https://github.com/nimpylib/wasm_minimal_protocol",
     "method": "git",
     "tags": [
       "library",
@@ -10855,7 +10919,8 @@
     ],
     "description": "macros and helpers to write Typst Plugin in Nim",
     "license": "MIT",
-    "web": "https://wasm-minimal-protocol.nimpylib.org"
+    "web": "https://github.com/nimpylib/wasm_minimal_protocol",
+    "doc": "https://wasm-minimal-protocol.nimpylib.org"
   },
   {
     "name": "graphemes",
