@@ -43269,5 +43269,26 @@
     "description": "Gitignore-aware recursive file listing and grep",
     "license": "MIT",
     "web": "https://github.com/fox0430/shirabe"
+  },
+  {
+    "name": "audio",
+    "url": "https://github.com/nimbase/audio",
+    "method": "git",
+    "tags": [
+      "audio",
+      "encoder",
+      "decoder",
+      "mp3",
+      "flac",
+      "aiff",
+      "aac",
+      "alac",
+      "caf",
+      "mkv",
+      "webm"
+    ],
+    "description": "Pure Nim audio encoders and decoders: WAV, FLAC, Vorbis, MP3, AAC, ALAC, AIFF, CAF",
+    "license": "MPL-2.0",
+    "web": "https://github.com/nimbase/audio"
   }
 ]
