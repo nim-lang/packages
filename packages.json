@@ -1,5 +1,22 @@
 [
   {
+    "name": "ngum",
+    "url": "https://github.com/cheeseonamonkey/nim-ngum",
+    "method": "git",
+    "tags": [
+      "terminal",
+      "tui",
+      "cli",
+      "ansi",
+      "styling",
+      "prompts",
+      "widgets"
+    ],
+    "description": "A Nim port of Gum with composable terminal styling, layouts, widgets and interactive prompts.",
+    "license": "MIT+",
+    "web": "https://github.com/cheeseonamonkey/nim-ngum"
+  },
+  {
     "name": "cidr",
     "url": "https://github.com/Uyuz-ux/cidr",
     "method": "git",
