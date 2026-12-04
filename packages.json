@@ -12,8 +12,8 @@
       "prompts",
       "widgets"
     ],
-    "description": "Gum-inspired terminal toolkit for Nim: composable styling, layout, widgets and interactive CLI prompts.",
-    "license": "MIT (soul clause)",
+    "description": "A Nim port of Gum with composable terminal styling, layouts, widgets and interactive prompts.",
+    "license": "MIT+",
     "web": "https://github.com/cheeseonamonkey/nim-ngum"
   },
   {
