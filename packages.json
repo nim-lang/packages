@@ -7,9 +7,12 @@
       "terminal",
       "tui",
       "cli",
-      "ansi"
+      "ansi",
+      "styling",
+      "prompts",
+      "widgets"
     ],
-    "description": "Gum-inspired terminal commands and composable terminal UI primitives for Nim.",
+    "description": "Gum-inspired terminal toolkit for Nim: composable styling, layout, widgets and interactive CLI prompts.",
     "license": "MIT (soul clause)",
     "web": "https://github.com/cheeseonamonkey/nim-ngum"
   },
