@@ -43307,5 +43307,28 @@
     "description": "Pure Nim audio encoders and decoders: WAV, FLAC, Vorbis, MP3, AAC, ALAC, AIFF, CAF",
     "license": "MPL-2.0",
     "web": "https://github.com/nimbase/audio"
+  },
+  {
+    "name": "pelagic",
+    "url": "https://github.com/DelfinVT-uwu/pelagic",
+    "method": "git",
+    "tags": [
+      "crypto",
+      "cryptography",
+      "post-quantum",
+      "ml-kem",
+      "ml-dsa",
+      "slh-dsa",
+      "aes",
+      "chacha20",
+      "ed25519",
+      "x25519",
+      "sha3",
+      "argon2"
+    ],
+    "description": "Experimental cryptography library with post-quantum algorithms (ML-KEM, ML-DSA, SLH-DSA, Falcon, FrodoKEM, HQC, Classic McEliece), Ed25519, X25519, AES-GCM, ChaCha20-Poly1305, SHA-2, SHA-3, BLAKE2 and Argon2. Not audited.",
+    "license": "Apache-2.0",
+    "web": "https://github.com/DelfinVT-uwu/pelagic",
+    "doc": "https://delfinvt-uwu.github.io/pelagic/"
   }
 ]
