@@ -4,15 +4,17 @@
     "url": "https://github.com/cheeseonamonkey/nim-ngum",
     "method": "git",
     "tags": [
-      "terminal",
       "tui",
+      "terminal",
       "cli",
       "ansi",
       "styling",
       "prompts",
-      "widgets"
+      "widgets",
+      "library",
+      "gum"
     ],
-    "description": "A Nim port of Gum with composable terminal styling, layouts, widgets and interactive prompts.",
+    "description": "Composable TUI toolkit for Nim (evolved from a Charm gum port): ANSI styling, layout, nested menus with checkboxes/typeahead, and keyboard/mouse input as library modules plus a gum-style CLI.",
     "license": "MIT+",
     "web": "https://github.com/cheeseonamonkey/nim-ngum"
   },
