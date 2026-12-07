@@ -43332,5 +43332,20 @@
     "license": "Apache-2.0",
     "web": "https://github.com/DelfinVT-uwu/pelagic",
     "doc": "https://delfinvt-uwu.github.io/pelagic/"
+  },
+  {
+    "name": "goldie",
+    "url": "https://github.com/madprops/goldie",
+    "method": "git",
+    "tags": [
+      "search",
+      "grep",
+      "cli",
+      "regex",
+      "files"
+    ],
+    "description": "Fast, multi-threaded recursive text and regex file searcher",
+    "license": "GPL-3.0-only",
+    "web": "https://github.com/madprops/goldie"
   }
 ]
