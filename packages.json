@@ -43345,5 +43345,20 @@
     "description": "A minimal terminal-based software engineering agent",
     "license": "MIT+",
     "web": "https://github.com/cheeseonamonkey/nimagent"
+  },
+  {
+    "name": "goldie",
+    "url": "https://github.com/madprops/goldie",
+    "method": "git",
+    "tags": [
+      "search",
+      "grep",
+      "cli",
+      "regex",
+      "files"
+    ],
+    "description": "Fast, multi-threaded recursive text and regex file searcher",
+    "license": "GPL-3.0-only",
+    "web": "https://github.com/madprops/goldie"
   }
 ]
