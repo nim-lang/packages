@@ -43347,5 +43347,72 @@
     "description": "Fast, multi-threaded recursive text and regex file searcher",
     "license": "GPL-3.0-only",
     "web": "https://github.com/madprops/goldie"
+  },
+  {
+    "name": "Alchemist",
+    "url": "https://gitlab.com/aceoflaguna/alchemist.git",
+    "method": "git",
+    "tags": [
+      "framework",
+      "micro",
+      "web",
+      "http"
+    ],
+    "description": "Fully async web microframework for Nim. Epoll on Linux. ExpressJS style of coding",
+    "license": "MIT",
+    "web": "https://gitlab.com/aceoflaguna/alchemist",
+    "doc": "https://gitlab.com/aceoflaguna/alchemist/-/blob/main/DOCS.md"
+  },
+  {
+    "name": "Midas",
+    "url": "https://gitlab.com/aceoflaguna/midas.git",
+    "method": "git",
+    "tags": [
+      "json",
+      "serialization",
+      "deserialization",
+      "serialize",
+      "deserialize"
+    ],
+    "description": "A friendly JSON library in the spirit of Newtonsoft.Json: a mutable document model, path queries, typed (de)serialization, and errors you can actually debug",
+    "license": "MIT",
+    "web": "https://gitlab.com/aceoflaguna/midas",
+    "doc": "https://gitlab.com/aceoflaguna/midas/-/blob/main/DOCS.md"
+  },
+  {
+    "name": "Radiance",
+    "url": "https://gitlab.com/aceoflaguna/radiance.git",
+    "method": "git",
+    "tags": [
+      "async",
+      "sql",
+      "driver",
+      "mariadb",
+      "mysql",
+      "postgresql",
+      "postgres"
+    ],
+    "description": "A fully asynchronous PostgreSQL, MySQL and MariaDB driver for Nim 2",
+    "license": "MIT",
+    "web": "https://gitlab.com/aceoflaguna/radiance",
+    "doc": "https://gitlab.com/aceoflaguna/radiance/-/blob/main/DOCS.md"
+  },
+  {
+    "name": "Admiral",
+    "url": "https://gitlab.com/aceoflaguna/admiral.git",
+    "method": "git",
+    "tags": [
+      "adminer",
+      "admin",
+      "sql",
+      "manager",
+      "postgresql",
+      "mysql",
+      "mariadb"
+    ],
+    "description": "A web database manager for PostgreSQL, MySQL and MariaDB",
+    "license": "MIT",
+    "web": "https://gitlab.com/aceoflaguna/admiral",
+    "doc": "https://gitlab.com/aceoflaguna/admiral/-/blob/main/README.md"
   }
 ]
