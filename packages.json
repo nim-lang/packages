@@ -43414,5 +43414,18 @@
     "license": "MIT",
     "web": "https://gitlab.com/aceoflaguna/admiral",
     "doc": "https://gitlab.com/aceoflaguna/admiral/-/blob/main/README.md"
+  },
+  {
+    "name": "mini_nim_agent",
+    "url": "https://github.com/cheeseonamonkey/mini-nim-agent",
+    "method": "git",
+    "tags": [
+      "agent",
+      "cli",
+      "automation"
+    ],
+    "description": "A minimal terminal-based software engineering agent for interactive use and CI workflows",
+    "license": "MIT+",
+    "web": "https://github.com/cheeseonamonkey/mini-nim-agent"
   }
 ]
