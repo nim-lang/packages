@@ -43332,5 +43332,18 @@
     "license": "Apache-2.0",
     "web": "https://github.com/DelfinVT-uwu/pelagic",
     "doc": "https://delfinvt-uwu.github.io/pelagic/"
+  },
+  {
+    "name": "nimagent",
+    "url": "https://github.com/cheeseonamonkey/nimagent",
+    "method": "git",
+    "tags": [
+      "agent",
+      "cli",
+      "automation"
+    ],
+    "description": "A minimal terminal-based software engineering agent",
+    "license": "MIT+",
+    "web": "https://github.com/cheeseonamonkey/nimagent"
   }
 ]
