@@ -151,7 +151,7 @@
   },
   {
     "name": "prx",
-    "url": "https://github.com/thebadinteger/prx.git",
+    "url": "https://gitlab.com/badinteger/prx.git",
     "method": "git",
     "tags": [
       "proxy",
@@ -164,7 +164,7 @@
     ],
     "description": "universal proxy client and server library for Nim",
     "license": "MIT",
-    "web": "https://github.com/thebadinteger/prx"
+    "web": "https://gitlab.com/badinteger/prx"
   },
   {
     "name": "terminal_widgets",
