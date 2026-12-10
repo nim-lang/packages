@@ -43470,5 +43470,22 @@
     "description": "Dual-engine AI image and video spec helpers, flat-rate plan calculator, and FFmpeg utilities for Luroa AI",
     "license": "MIT",
     "web": "https://luroa.ai/"
+  },
+  {
+    "name": "nimvcl",
+    "url": "https://github.com/Vyrnexis/nimvcl",
+    "method": "git",
+    "tags": [
+      "gui",
+      "ui",
+      "sdl3",
+      "vcl",
+      "delphi",
+      "widgets",
+      "desktop"
+    ],
+    "description": "Delphi VCL-style UI library for Nim, drawn with SDL3",
+    "license": "MIT",
+    "web": "https://github.com/Vyrnexis/nimvcl"
   }
 ]
