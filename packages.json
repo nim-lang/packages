@@ -43440,5 +43440,19 @@
     "description": "Browser-based IDE for Nim (with first-class AI chat integration)",
     "license": "MIT",
     "web": "https://github.com/Niminem/nimium"
+  },
+  {
+    "name": "cucumber_nim",
+    "url": "https://github.com/somenoe/cucumber-nim",
+    "method": "git",
+    "tags": [
+      "testing",
+      "bdd",
+      "cucumber",
+      "gherkin"
+    ],
+    "description": "Cucumber Wire server for Nim step definitions",
+    "license": "MIT",
+    "web": "https://github.com/somenoe/cucumber-nim"
   }
 ]
