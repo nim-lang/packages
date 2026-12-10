@@ -43454,5 +43454,21 @@
     "description": "Cucumber Wire server for Nim step definitions",
     "license": "MIT",
     "web": "https://github.com/somenoe/cucumber-nim"
+  },
+  {
+    "name": "luroa",
+    "url": "https://github.com/ck1387/luroa-nim",
+    "method": "git",
+    "tags": [
+      "ai",
+      "video",
+      "image",
+      "sdk",
+      "pricing",
+      "ffmpeg"
+    ],
+    "description": "Dual-engine AI image and video spec helpers, flat-rate plan calculator, and FFmpeg utilities for Luroa AI",
+    "license": "MIT",
+    "web": "https://luroa.ai/"
   }
 ]
