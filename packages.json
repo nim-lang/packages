@@ -43487,5 +43487,22 @@
     "description": "Delphi VCL-style UI library for Nim, drawn with SDL3",
     "license": "MIT",
     "web": "https://github.com/Vyrnexis/nimvcl"
+  },
+  {
+    "name": "nimrad",
+    "url": "https://github.com/Vyrnexis/NimRAD",
+    "method": "git",
+    "tags": [
+      "ide",
+      "rad",
+      "gui",
+      "delphi",
+      "nimvcl",
+      "sdl3",
+      "designer"
+    ],
+    "description": "A Delphi-style RAD IDE with a visual form designer for building nimvcl applications",
+    "license": "MIT",
+    "web": "https://github.com/Vyrnexis/NimRAD"
   }
 ]
