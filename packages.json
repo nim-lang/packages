@@ -43427,5 +43427,18 @@
     "description": "A minimal terminal-based software engineering agent for interactive use and CI workflows",
     "license": "MIT+",
     "web": "https://github.com/cheeseonamonkey/mini-nim-agent"
+  },
+  {
+    "name": "nimium",
+    "url": "https://github.com/Niminem/nimium",
+    "method": "git",
+    "tags": [
+      "ide",
+      "editor",
+      "ai"
+    ],
+    "description": "Browser-based IDE for Nim (with first-class AI chat integration)",
+    "license": "MIT",
+    "web": "https://github.com/Niminem/nimium"
   }
 ]
