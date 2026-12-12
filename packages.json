@@ -43504,5 +43504,23 @@
     "description": "A Delphi-style RAD IDE with a visual form designer for building nimvcl applications",
     "license": "MIT",
     "web": "https://github.com/Vyrnexis/NimRAD"
+  },
+  {
+    "name": "shapeshifter",
+    "url": "https://github.com/emilianomsilva/shapeshifter",
+    "method": "git",
+    "tags": [
+      "gui",
+      "ui",
+      "widgets",
+      "html",
+      "css",
+      "opengl",
+      "desktop",
+      "wasm"
+    ],
+    "description": "Build-time HTML/CSS to native desktop UI compiler and pure-Nim 2D/3D engine (Chrome CDP extractor, Flutter-style widgets, OpenGL/Wayland/X11, wasm32 engine). Zero dependencies.",
+    "license": "MIT",
+    "web": "https://github.com/emilianomsilva/shapeshifter"
   }
 ]
