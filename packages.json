@@ -14223,6 +14223,20 @@
     "web": "https://github.com/treeform/fixxy"
   },
   {
+    "name": "marky",
+    "url": "https://github.com/treeform/marky",
+    "method": "git",
+    "tags": [
+      "markdown",
+      "parser",
+      "html",
+      "renderer"
+    ],
+    "description": "A Markdown subset parser with a node tree and HTML renderer.",
+    "license": "MIT",
+    "web": "https://github.com/treeform/marky"
+  },
+  {
     "name": "xdo",
     "url": "https://github.com/juancarlospaco/nim-xdo",
     "method": "git",
