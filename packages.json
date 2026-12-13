@@ -43538,7 +43538,7 @@
     "web": "https://github.com/emilianomsilva/shapeshifter"
   },
   {
-    "name": "cefnim",
+    "name": "nim_cef",
     "url": "https://github.com/emilianomsilva/nim-cef",
     "method": "git",
     "tags": [
