@@ -43536,5 +43536,20 @@
     "description": "Build-time HTML/CSS to native desktop UI compiler and pure-Nim 2D/3D engine (Chrome CDP extractor, Flutter-style widgets, OpenGL/Wayland/X11, wasm32 engine). Zero dependencies.",
     "license": "MIT",
     "web": "https://github.com/emilianomsilva/shapeshifter"
+  },
+  {
+    "name": "saezh",
+    "url": "https://github.com/Alex-PLACET/saezh",
+    "method": "git",
+    "tags": [
+      "arrow",
+      "apache-arrow",
+      "columnar",
+      "dataframe",
+      "data"
+    ],
+    "description": "Apache Arrow columnar in-memory format for Nim",
+    "license": "Apache-2.0",
+    "web": "https://github.com/Alex-PLACET/saezh"
   }
 ]
