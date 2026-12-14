@@ -8031,18 +8031,20 @@
   },
   {
     "name": "nimCEF",
-    "url": "https://github.com/jangko/nimCEF",
+    "url": "https://github.com/emilianomsilva/nim-cef",
     "method": "git",
     "tags": [
       "chromium",
       "embedded",
       "framework",
       "cef",
-      "wrapper"
+      "wrapper",
+      "bindings",
+      "gui"
     ],
-    "description": "Nim wrapper for the Chromium Embedded Framework",
+    "description": "Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge, resource manager). Successor to jangko/nimCEF. Linux verified.",
     "license": "MIT",
-    "web": "https://github.com/jangko/nimCEF"
+    "web": "https://github.com/emilianomsilva/nim-cef"
   },
   {
     "name": "migrate",
@@ -43536,22 +43538,5 @@
     "description": "Build-time HTML/CSS to native desktop UI compiler and pure-Nim 2D/3D engine (Chrome CDP extractor, Flutter-style widgets, OpenGL/Wayland/X11, wasm32 engine). Zero dependencies.",
     "license": "MIT",
     "web": "https://github.com/emilianomsilva/shapeshifter"
-  },
-  {
-    "name": "nim_cef",
-    "url": "https://github.com/emilianomsilva/nim-cef",
-    "method": "git",
-    "tags": [
-      "cef",
-      "chromium",
-      "embedded",
-      "framework",
-      "wrapper",
-      "bindings",
-      "gui"
-    ],
-    "description": "Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (197 structs layout-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge, resource manager). Clean-room successor to nimCEF. Linux verified.",
-    "license": "MIT",
-    "web": "https://github.com/emilianomsilva/nim-cef"
   }
 ]
