@@ -43551,5 +43551,24 @@
     "description": "Apache Arrow columnar in-memory format for Nim",
     "license": "Apache-2.0",
     "web": "https://github.com/Alex-PLACET/saezh"
+  },
+  {
+    "name": "autotouch",
+    "url": "https://github.com/Autotouch-AI/autotouch-nim",
+    "method": "git",
+    "tags": [
+      "sdk",
+      "api",
+      "rest",
+      "sales",
+      "crm",
+      "b2b",
+      "outbound",
+      "autotouch"
+    ],
+    "description": "Official Nim SDK for the Autotouch AI REST API — zero-dependency Nim 2.0+ client for leads, companies, and auth.",
+    "license": "MIT",
+    "web": "https://www.autotouch.ai",
+    "doc": "https://www.autotouch.ai/docs"
   }
 ]
