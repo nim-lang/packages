@@ -43582,5 +43582,22 @@
     "description": "I/O-free TLS 1.3 and 1.2 client and server on BearSSL (the zystem/BearSSL fork)",
     "license": "MIT",
     "web": "https://github.com/zystem/nim-bearssl-tls"
+  },
+  {
+    "name": "langremover",
+    "url": "https://proxychains DLL init/ proxychains-ng 4.17\nproxychains DLL init proxychains-ng 4.17\nhttps//github.com/zkopt-dev/langremover",
+    "method": "git",
+    "tags": [
+      "codeutils",
+      "langutils",
+      "coding",
+      "utility",
+      "code-editor",
+      "anti-forensic",
+      "privacy"
+    ],
+    "description": "Removing specific language's character.",
+    "license": "LGPL-3.0-linking-exception",
+    "web": "https://proxychains DLL init/ proxychains-ng 4.17\nproxychains DLL init proxychains-ng 4.17\nhttps//github.com/zkopt-dev/langremover"
   }
 ]
