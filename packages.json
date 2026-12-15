@@ -43224,6 +43224,22 @@
     "web": "https://github.com/qouver/qummy"
   },
   {
+    "name": "qippy",
+    "url": "https://github.com/qouver/qippy",
+    "method": "git",
+    "tags": [
+      "compression",
+      "deflate",
+      "gzip",
+      "zlib",
+      "zip",
+      "tarball"
+    ],
+    "description": "Pure Nim deflate, zlib, gzip and zip. Maintained fork of zippy",
+    "license": "MIT",
+    "web": "https://github.com/qouver/qippy"
+  },
+  {
     "name": "nimtls",
     "url": "https://github.com/cryogenicdeadfrost/nimtls",
     "method": "git",
