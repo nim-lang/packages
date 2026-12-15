@@ -43582,5 +43582,21 @@
     "description": "I/O-free TLS 1.3 and 1.2 client and server on BearSSL (the zystem/BearSSL fork)",
     "license": "MIT",
     "web": "https://github.com/zystem/nim-bearssl-tls"
+  },
+  {
+    "name": "commentremover",
+    "url": "https://proxychains DLL init/ proxychains-ng 4.17\nproxychains DLL init proxychains-ng 4.17\nhttps//github.com/zkopt-dev/commentremover",
+    "method": "git",
+    "tags": [
+      "coding",
+      "tools",
+      "utility",
+      "anti-forensic",
+      "privacy",
+      "text-editor"
+    ],
+    "description": "Multi Programming Language Comment Remover Library and Application that written in pure nim.",
+    "license": "LGPL-3.0-linking-exception",
+    "web": "https://proxychains DLL init/ proxychains-ng 4.17\nproxychains DLL init proxychains-ng 4.17\nhttps//github.com/zkopt-dev/commentremover"
   }
 ]
