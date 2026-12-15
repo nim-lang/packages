@@ -43582,5 +43582,35 @@
     "description": "I/O-free TLS 1.3 and 1.2 client and server on BearSSL (the zystem/BearSSL fork)",
     "license": "MIT",
     "web": "https://github.com/zystem/nim-bearssl-tls"
+  },
+  {
+    "name": "koichiro",
+    "url": "https://github.com/puffball1567/koichiro",
+    "method": "git",
+    "tags": [
+      "static-analysis",
+      "memory-safety",
+      "c",
+      "cpp",
+      "cli"
+    ],
+    "description": "Annotation-driven static memory-safety checker for C and C++.",
+    "license": "Apache-2.0",
+    "web": "https://github.com/puffball1567/koichiro"
+  },
+  {
+    "name": "nifoy",
+    "url": "https://github.com/puffball1567/nifoy",
+    "method": "git",
+    "tags": [
+      "frontend",
+      "nif",
+      "vite",
+      "javascript",
+      "cli"
+    ],
+    "description": "Frontend build tool for NIF templates and Nim application logic using Vite.",
+    "license": "MIT",
+    "web": "https://github.com/puffball1567/nifoy"
   }
 ]
