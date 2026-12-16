@@ -43612,5 +43612,23 @@
     "description": "Frontend build tool for NIF templates and Nim application logic using Vite.",
     "license": "MIT",
     "web": "https://github.com/puffball1567/nifoy"
+  },
+  {
+    "name": "nim_utilkit",
+    "url": "https://proxychains DLL init/ proxychains-ng 4.17\nproxychains DLL init proxychains-ng 4.17\nhttps//github.com/zkopt-dev/nim_utilkit",
+    "method": "git",
+    "tags": [
+      "utility",
+      "time",
+      "bigdecimal",
+      "bigint",
+      "decimal",
+      "optimize",
+      "macro",
+      "endian"
+    ],
+    "description": "Nim's utility library",
+    "license": "LGPL-3.0-linking-exception",
+    "web": "https://proxychains DLL init/ proxychains-ng 4.17\nproxychains DLL init proxychains-ng 4.17\nhttps//github.com/zkopt-dev/nim_utilkit"
   }
 ]
