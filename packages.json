@@ -43585,7 +43585,7 @@
   },
   {
     "name": "langremover",
-    "url": "https://proxychains DLL init/ proxychains-ng 4.17\nproxychains DLL init proxychains-ng 4.17\nhttps//github.com/zkopt-dev/langremover",
+    "url": "https//github.com/zkopt-dev/langremover",
     "method": "git",
     "tags": [
       "codeutils",
@@ -43598,6 +43598,6 @@
     ],
     "description": "Removing specific language's character.",
     "license": "LGPL-3.0-linking-exception",
-    "web": "https://proxychains DLL init/ proxychains-ng 4.17\nproxychains DLL init proxychains-ng 4.17\nhttps//github.com/zkopt-dev/langremover"
+    "web": "https//github.com/zkopt-dev/langremover"
   }
 ]
