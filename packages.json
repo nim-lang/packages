@@ -43585,7 +43585,7 @@
   },
   {
     "name": "nim_utils",
-    "url": "https://proxychains DLL init/ proxychains-ng 4.17\nproxychains DLL init proxychains-ng 4.17\nhttps//github.com/zkopt-dev/nim_utils",
+    "url": "https://github.com/zkopt-dev/nim_utils",
     "method": "git",
     "tags": [
       "utility",
@@ -43600,6 +43600,6 @@
     ],
     "description": "Nim's utility library ",
     "license": "LGPL-3.0-linking-exception",
-    "web": "https://proxychains DLL init/ proxychains-ng 4.17\nproxychains DLL init proxychains-ng 4.17\nhttps//github.com/zkopt-dev/nim_utils"
+    "web": "https://github.com/zkopt-dev/nim_utils"
   }
 ]
