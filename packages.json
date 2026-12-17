@@ -43630,5 +43630,37 @@
     "description": "Nim's utility library",
     "license": "LGPL-3.0-linking-exception",
     "web": "https://github.com/zkopt-dev/nim_utilkit"
+  },
+  {
+    "name": "langremover",
+    "url": "https://github.com/zkopt-dev/langremover",
+    "method": "git",
+    "tags": [
+      "codeutils",
+      "anti-forensic",
+      "privacy",
+      "development",
+      "tool",
+      "code-edit"
+    ],
+    "description": "Removing specific language's character.",
+    "license": "LGPL-3.0-linking-exception",
+    "web": "https://github.com/zkopt-dev/langremover"
+  },
+  {
+    "name": "commentremover",
+    "url": "https://github.com/zkopt-dev/commentremover",
+    "method": "git",
+    "tags": [
+      "codeutils",
+      "anti-forensic",
+      "privacy",
+      "development",
+      "tool",
+      "code-edit"
+    ],
+    "description": "Multi Programming Language Comment Remover Library and Application that written in pure nim.",
+    "license": "LGPL-3.0-linking-exception",
+    "web": "https://github.com/zkopt-dev/commentremover"
   }
 ]
