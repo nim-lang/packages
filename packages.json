@@ -43662,5 +43662,23 @@
     "description": "Multi Programming Language Comment Remover Library and Application that written in pure nim.",
     "license": "LGPL-3.0-linking-exception",
     "web": "https://github.com/zkopt-dev/commentremover"
+  },
+  {
+    "name": "freight_ai_readiness",
+    "url": "https://github.com/stjmelliott/freight_ai_readiness_nim",
+    "method": "git",
+    "tags": [
+      "freight",
+      "logistics",
+      "trucking",
+      "tms",
+      "edi",
+      "ai-readiness",
+      "roi",
+      "supply-chain"
+    ],
+    "description": "Zero-dependency Nim library for Freight Transportation AI Readiness scoring and Carrier Detention/Dispatch ROI modeling by Strong Tower Consulting, LLC.",
+    "license": "MIT",
+    "web": "https://strongtoweronline.com/ai-consulting"
   }
 ]
