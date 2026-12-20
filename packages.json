@@ -43662,5 +43662,23 @@
     "description": "Multi Programming Language Comment Remover Library and Application that written in pure nim.",
     "license": "LGPL-3.0-linking-exception",
     "web": "https://github.com/zkopt-dev/commentremover"
+  },
+  {
+    "name": "gettext_i18n",
+    "url": "https://github.com/Latz/nim_gettext_i18n",
+    "method": "git",
+    "tags": [
+      "gettext",
+      "i18n",
+      "l10n",
+      "translation",
+      "localization",
+      "po",
+      "mo",
+      "wordpress"
+    ],
+    "description": "gettext-style i18n modelled on WordPress l10n",
+    "license": "MIT",
+    "web": "https://github.com/Latz/nim_gettext_i18n"
   }
 ]
