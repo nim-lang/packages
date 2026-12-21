@@ -43683,6 +43683,20 @@
     "web": "https://github.com/Latz/nim_gettext_i18n"
   },
   {
+    "name": "textboundary",
+    "url": "https://github.com/poyeshsoftware/textboundary",
+    "method": "git",
+    "tags": [
+      "utf8",
+      "streaming",
+      "validation",
+      "text"
+    ],
+    "description": "Incremental UTF-8 diagnostics with byte offsets, bounded error samples and line-ending statistics",
+    "license": "MIT",
+    "web": "https://github.com/poyeshsoftware/textboundary"
+  },
+  {
     "name": "boringssl",
     "url": "https://github.com/vacp2p/nim-boringssl",
     "method": "git",
