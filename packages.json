@@ -43681,5 +43681,20 @@
     "description": "gettext-style i18n modelled on WordPress l10n",
     "license": "MIT",
     "web": "https://github.com/Latz/nim_gettext_i18n"
+  },
+  {
+    "name": "boringssl",
+    "url": "https://github.com/vacp2p/nim-boringssl",
+    "method": "git",
+    "tags": [
+      "boringssl",
+      "crypto",
+      "ssl",
+      "tls",
+      "wrapper"
+    ],
+    "description": "Nim ffi bindings for boringssl",
+    "license": "MIT",
+    "web": "https://github.com/vacp2p/nim-boringssl"
   }
 ]
