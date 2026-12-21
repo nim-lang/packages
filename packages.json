@@ -1,5 +1,18 @@
 [
-  {"name": "fig", "url": "https://github.com/clab-lang/fig", "method": "git", "tags": ["graphics", "2d", "game", "sdl3", "gpu"], "description": "Native 2D development library for Nim with UI and GPU compute.", "license": "MIT"},
+  {
+    "name": "fig",
+    "url": "https://github.com/clab-lang/fig",
+    "method": "git",
+    "tags": [
+      "graphics",
+      "2d",
+      "game",
+      "sdl3",
+      "gpu"
+    ],
+    "description": "Native 2D development library for Nim with UI and GPU compute.",
+    "license": "MIT"
+  },
   {
     "name": "ngum",
     "url": "https://github.com/cheeseonamonkey/nim-ngum",
@@ -43710,5 +43723,18 @@
     "description": "Nim ffi bindings for boringssl",
     "license": "MIT",
     "web": "https://github.com/vacp2p/nim-boringssl"
+  },
+  {
+    "name": "tescii_api",
+    "url": "https://github.com/SlibProg/tesciiApi",
+    "method": "git",
+    "tags": [
+      "ascii",
+      "art",
+      "lib"
+    ],
+    "description": "An text to ascii art lib",
+    "license": "MIT",
+    "web": "https://github.com/SlibProg/tesciiApi"
   }
 ]
