@@ -43536,8 +43536,8 @@
     "web": "https://github.com/Vyrnexis/NimRAD"
   },
   {
-    "name": "shapeshifter",
-    "url": "https://github.com/emilianomsilva/shapeshifter",
+    "name": "shapeshifter-nim",
+    "url": "https://github.com/emilianomsilva/shapeshifter-nim",
     "method": "git",
     "tags": [
       "gui",
@@ -43551,7 +43551,7 @@
     ],
     "description": "Build-time HTML/CSS to native desktop UI compiler and pure-Nim 2D/3D engine (Chrome CDP extractor, Flutter-style widgets, OpenGL/Wayland/X11, wasm32 engine). Zero dependencies.",
     "license": "MIT",
-    "web": "https://github.com/emilianomsilva/shapeshifter"
+    "web": "https://github.com/emilianomsilva/shapeshifter-nim"
   },
   {
     "name": "saezh",
