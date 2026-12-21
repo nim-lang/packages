@@ -43695,5 +43695,20 @@
     "description": "Incremental UTF-8 diagnostics with byte offsets, bounded error samples and line-ending statistics",
     "license": "MIT",
     "web": "https://github.com/poyeshsoftware/textboundary"
+  },
+  {
+    "name": "boringssl",
+    "url": "https://github.com/vacp2p/nim-boringssl",
+    "method": "git",
+    "tags": [
+      "boringssl",
+      "crypto",
+      "ssl",
+      "tls",
+      "wrapper"
+    ],
+    "description": "Nim ffi bindings for boringssl",
+    "license": "MIT",
+    "web": "https://github.com/vacp2p/nim-boringssl"
   }
 ]
