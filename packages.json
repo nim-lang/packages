@@ -1,4 +1,5 @@
 [
+  {"name": "fig", "url": "https://github.com/clab-lang/fig", "method": "git", "tags": ["graphics", "2d", "game", "sdl3", "gpu"], "description": "Native 2D development library for Nim with UI and GPU compute.", "license": "MIT"},
   {
     "name": "ngum",
     "url": "https://github.com/cheeseonamonkey/nim-ngum",
