@@ -43735,5 +43735,21 @@
     "description": "sweet typed yaml dialect without hell: yaml straight into your Nim types (jsony style)",
     "license": "MIT",
     "web": "https://pietroppeter.github.io/yammy/"
+  },
+  {
+    "name": "nimaki",
+    "url": "https://github.com/pietroppeter/nimaki",
+    "method": "git",
+    "tags": [
+      "mermaid",
+      "diagram",
+      "svg",
+      "renderer",
+      "javascript",
+      "library"
+    ],
+    "description": "Mermaid text to SVG diagrams in Nim, native and JavaScript: a port of Pele, identical to it byte for byte",
+    "license": "MIT",
+    "web": "https://pietroppeter.github.io/nimaki/"
   }
 ]
