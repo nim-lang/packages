@@ -7688,6 +7688,15 @@
     "web": "https://github.com/achesak/nim-subviewer"
   },
   {
+    "name": "kilohinta",
+    "url": "https://github.com/kahvitarjous/kilohinta-nim",
+    "method": "git",
+    "tags": ["utility", "calculator", "price"],
+    "description": "Compare grocery offers by price per kilo (EUR/kg): parse Finnish prices and pack weights, rank offers cheapest first",
+    "license": "MIT",
+    "web": "https://kahvitarjous.com/kahvin-kilohinta/"
+  },
+  {
     "name": "Kinto",
     "url": "https://github.com/OpenSystemsLab/kinto.nim",
     "method": "git",
