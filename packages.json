@@ -8041,18 +8041,20 @@
   },
   {
     "name": "nimCEF",
-    "url": "https://github.com/jangko/nimCEF",
+    "url": "https://github.com/emilianomsilva/nim-cef",
     "method": "git",
     "tags": [
       "chromium",
       "embedded",
       "framework",
       "cef",
-      "wrapper"
+      "wrapper",
+      "bindings",
+      "gui"
     ],
-    "description": "Nim wrapper for the Chromium Embedded Framework",
+    "description": "Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge, resource manager). Successor to jangko/nimCEF. Linux verified.",
     "license": "MIT",
-    "web": "https://github.com/jangko/nimCEF"
+    "web": "https://github.com/emilianomsilva/nim-cef"
   },
   {
     "name": "migrate",
