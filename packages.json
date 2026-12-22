@@ -43751,5 +43751,15 @@
     "description": "Mermaid text to SVG diagrams in Nim, native and JavaScript: a port of Pele, identical to it byte for byte",
     "license": "MIT",
     "web": "https://pietroppeter.github.io/nimaki/"
+  },
+  {
+    "name": "nimbra",
+    "url": "https://github.com/Undeadguy0/Nimbra",
+    "method": "git",
+    "tags": ["cli", "command-line", "framework", "cobra"],
+    "description": "A CLI framework inspired by Go-Cobra",
+    "license": "MIT",
+    "web": "https://github.com/Undeadguy0/Nimbra"
   }
+
 ]
