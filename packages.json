@@ -43710,5 +43710,21 @@
     "description": "Nim ffi bindings for boringssl",
     "license": "MIT",
     "web": "https://github.com/vacp2p/nim-boringssl"
+  },
+  {
+    "name": "yammy",
+    "url": "https://github.com/pietroppeter/yammy",
+    "method": "git",
+    "tags": [
+      "yaml",
+      "parser",
+      "serialization",
+      "jsony",
+      "front-matter",
+      "config"
+    ],
+    "description": "sweet typed yaml dialect without hell: yaml straight into your Nim types (jsony style)",
+    "license": "MIT",
+    "web": "https://pietroppeter.github.io/yammy/"
   }
 ]
