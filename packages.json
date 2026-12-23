@@ -22552,6 +22552,22 @@
     "web": "https://github.com/capocasa/nim-dav1d"
   },
   {
+    "name": "libXapian",
+    "url": "https://github.com/Balans097/libXapian",
+    "method": "git",
+    "tags": [
+      "xapian",
+      "search",
+      "full-text-search",
+      "indexing",
+      "wrapper",
+      "ffi"
+    ],
+    "description": "Nim wrapper and high-level indexing/search API for Xapian >= 2.0",
+    "license": "MIT",
+    "web": "https://github.com/Balans097/libXapian"
+  },
+  {
     "name": "nimviz",
     "url": "https://github.com/Rekihyt/nimviz",
     "method": "git",
