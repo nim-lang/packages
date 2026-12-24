@@ -1,5 +1,18 @@
 [
-  {"name": "fig", "url": "https://github.com/clab-lang/fig", "method": "git", "tags": ["graphics", "2d", "game", "sdl3", "gpu"], "description": "Native 2D development library for Nim with UI and GPU compute.", "license": "MIT"},
+  {
+    "name": "fig",
+    "url": "https://github.com/clab-lang/fig",
+    "method": "git",
+    "tags": [
+      "graphics",
+      "2d",
+      "game",
+      "sdl3",
+      "gpu"
+    ],
+    "description": "Native 2D development library for Nim with UI and GPU compute.",
+    "license": "MIT"
+  },
   {
     "name": "ngum",
     "url": "https://github.com/cheeseonamonkey/nim-ngum",
@@ -7691,7 +7704,11 @@
     "name": "kilohinta",
     "url": "https://github.com/kahvitarjous/kilohinta-nim",
     "method": "git",
-    "tags": ["utility", "calculator", "price"],
+    "tags": [
+      "utility",
+      "calculator",
+      "price"
+    ],
     "description": "Compare grocery offers by price per kilo (EUR/kg): parse Finnish prices and pack weights, rank offers cheapest first",
     "license": "MIT",
     "web": "https://kahvitarjous.com/kahvin-kilohinta/"
@@ -43772,10 +43789,29 @@
     "name": "nimbra",
     "url": "https://github.com/Undeadguy0/Nimbra",
     "method": "git",
-    "tags": ["cli", "command-line", "framework", "cobra"],
+    "tags": [
+      "cli",
+      "command-line",
+      "framework",
+      "cobra"
+    ],
     "description": "A CLI framework inspired by Go-Cobra",
     "license": "MIT",
     "web": "https://github.com/Undeadguy0/Nimbra"
+  },
+  {
+    "name": "stablecoin_hot_submit",
+    "url": "https://github.com/payzum-hq/nim-stablecoin-hot-submit",
+    "method": "git",
+    "tags": [
+      "stablecoin",
+      "directory",
+      "payments",
+      "submit",
+      "sdk"
+    ],
+    "description": "Submit stablecoin businesses and products to the stablecoin.hot directory using an API token.",
+    "license": "MIT",
+    "web": "https://stablecoin.hot"
   }
-
 ]
