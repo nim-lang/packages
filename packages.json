@@ -43813,5 +43813,19 @@
     "description": "Submit stablecoin businesses and products to the stablecoin.hot directory using an API token.",
     "license": "MIT",
     "web": "https://stablecoin.hot"
+  },
+  {
+    "name": "tract",
+    "url": "https://github.com/bung87/tract",
+    "method": "git",
+    "tags": [
+      "deep-learning",
+      "inference-engine",
+      "onnx",
+      "runtime"
+    ],
+    "description": "Nim port of tract: a tiny, no-nonsense, self-contained neural network inference engine (ONNX)",
+    "license": "MIT or Apache-2.0",
+    "web": "https://github.com/bung87/tract"
   }
 ]
