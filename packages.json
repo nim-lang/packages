@@ -43827,5 +43827,21 @@
     "description": "Nim port of tract: a tiny, no-nonsense, self-contained neural network inference engine (ONNX)",
     "license": "MIT or Apache-2.0",
     "web": "https://github.com/bung87/tract"
+  },
+  {
+    "name": "nimarray",
+    "url": "https://github.com/pietroppeter/nimarray",
+    "method": "git",
+    "tags": [
+      "array",
+      "tensor",
+      "numpy",
+      "scientific",
+      "nimony",
+      "library"
+    ],
+    "description": "An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values",
+    "license": "MIT",
+    "web": "https://pietroppeter.github.io/nimarray/"
   }
 ]
