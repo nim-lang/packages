@@ -40515,22 +40515,6 @@
     "doc": "https://puffball1567.github.io/koutendb/"
   },
   {
-    "name": "clay_board_style_system",
-    "url": "https://github.com/puffball1567/clay-board-style-system",
-    "method": "git",
-    "tags": [
-      "gui",
-      "native-ui",
-      "css-like",
-      "style-system",
-      "sdl3",
-      "c-abi"
-    ],
-    "description": "A CSS-inspired primitive engine for native GUI toolkits.",
-    "license": "Apache-2.0",
-    "web": "https://github.com/puffball1567/clay-board-style-system"
-  },
-  {
     "name": "lumber",
     "url": "https://github.com/cryo2010/nim-lumber",
     "method": "git",
@@ -43625,21 +43609,6 @@
     "description": "I/O-free TLS 1.3 and 1.2 client and server on BearSSL (the zystem/BearSSL fork)",
     "license": "MIT",
     "web": "https://github.com/zystem/nim-bearssl-tls"
-  },
-  {
-    "name": "koichiro",
-    "url": "https://github.com/puffball1567/koichiro",
-    "method": "git",
-    "tags": [
-      "static-analysis",
-      "memory-safety",
-      "c",
-      "cpp",
-      "cli"
-    ],
-    "description": "Annotation-driven static memory-safety checker for C and C++.",
-    "license": "Apache-2.0",
-    "web": "https://github.com/puffball1567/koichiro"
   },
   {
     "name": "nifoy",
