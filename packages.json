@@ -43829,8 +43829,8 @@
     "web": "https://github.com/bung87/tract"
   },
   {
-    "name": "nimarray",
-    "url": "https://github.com/pietroppeter/nimarray",
+    "name": "narry",
+    "url": "https://github.com/pietroppeter/narry",
     "method": "git",
     "tags": [
       "array",
@@ -43842,6 +43842,6 @@
     ],
     "description": "An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values",
     "license": "MIT",
-    "web": "https://pietroppeter.github.io/nimarray/"
+    "web": "https://pietroppeter.github.io/narry/"
   }
 ]
