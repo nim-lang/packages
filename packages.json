@@ -43843,5 +43843,23 @@
     "description": "An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values",
     "license": "MIT",
     "web": "https://pietroppeter.github.io/nimarray/"
+  },
+  {
+    "name": "TextProcessing",
+    "url": "https://github.com/Balans097/TextProcessing",
+    "method": "git",
+    "tags": [
+      "text",
+      "text-processing",
+      "fb2",
+      "epub",
+      "docx",
+      "pdf",
+      "extraction",
+      "search"
+    ],
+    "description": "Text extraction and processing for books and office documents (English, Belarusian, Russian)",
+    "license": "MIT",
+    "web": "https://github.com/Balans097/TextProcessing"
   }
 ]
