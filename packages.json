@@ -2225,6 +2225,21 @@
     "doc": "https://yesdrx.github.io/bitarray/"
   },
   {
+    "name": "torchnim",
+    "url": "https://github.com/kbelludoo/torchnim",
+    "method": "git",
+    "tags": [
+      "deep-learning",
+      "machine-learning",
+      "neural-network",
+      "tensor",
+      "cuda"
+    ],
+    "description": "PyTorch-style tensor, autograd and nn core in pure Nim, with CUDA backend and 1.58-bit BitLinear",
+    "license": "MIT",
+    "web": "https://github.com/kbelludoo/torchnim"
+  },
+  {
     "name": "torim",
     "url": "https://github.com/Techno-Fox/torim",
     "method": "git",
