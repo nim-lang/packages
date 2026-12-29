@@ -14568,6 +14568,21 @@
     "web": "https://github.com/xmonader/nim-redisclient"
   },
   {
+    "name": "webpki_roots",
+    "url": "https://github.com/iftech/nim-webpki-roots",
+    "method": "git",
+    "tags": [
+      "certificates",
+      "tls",
+      "ssl",
+      "x509",
+      "crypto"
+    ],
+    "description": "Mozilla's root certificates as PEM",
+    "license": "MIT or Apache License 2.0 (code), MPL 2.0 (certificates)",
+    "web": "https://github.com/iftech/nim-webpki-roots"
+  },
+  {
     "name": "hackpad",
     "url": "https://github.com/juancarlospaco/nim-hackpad",
     "method": "git",
