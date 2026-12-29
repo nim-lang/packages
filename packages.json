@@ -1,5 +1,14 @@
 [
   {
+    "name": "loadline",
+    "url": "https://github.com/mrichman/loadline",
+    "method": "git",
+    "tags": ["app", "desktop", "system-monitor", "webview", "tui", "prometheus"],
+    "description": "Cross-platform system monitor: Nim + native web view (~1 MB binary), with TUI and Prometheus modes",
+    "license": "MIT",
+    "web": "https://github.com/mrichman/loadline"
+  },
+  {
     "name": "fig",
     "url": "https://github.com/clab-lang/fig",
     "method": "git",
