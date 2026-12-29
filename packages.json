@@ -682,7 +682,7 @@
   },
   {
     "name": "nimhuml",
-    "url": "https://github.com/w3Abhishek/nimhuml",
+    "url": "https://github.com/vaultdmn/nimhuml",
     "method": "git",
     "tags": [
       "huml",
@@ -694,7 +694,7 @@
     ],
     "description": "A Nim implementation of HUML (Human-Oriented Markup Language) parser and serializer",
     "license": "MIT",
-    "web": "https://github.com/w3Abhishek/nimhuml"
+    "web": "https://github.com/vaultdmn/nimhuml"
   },
   {
     "name": "json2schema",
@@ -743,44 +743,6 @@
     "license": "MIT",
     "method": "git",
     "web": "https://github.com/Monsler/gpt4free"
-  },
-  {
-    "name": "commodore",
-    "url": "https://github.com/ph4mished/commodore",
-    "method": "git",
-    "tags": [
-      "commodore",
-      "cli",
-      "command-line",
-      "argument",
-      "argparse",
-      "optparse"
-    ],
-    "description": "Commodore is a simple CLI parsing library.",
-    "license": "MIT",
-    "web": "https://github.com/ph4mished/commodore"
-  },
-  {
-    "name": "caesar",
-    "url": "https://github.com/ph4mished/caesar",
-    "method": "git",
-    "tags": [
-      "caesar"
-    ],
-    "description": "A simple tool for caesar cipher encoding and decoding",
-    "license": "MIT",
-    "web": "https://github.com/ph4mished/caesar"
-  },
-  {
-    "name": "morse",
-    "url": "https://github.com/ph4mished/morse",
-    "method": "git",
-    "tags": [
-      "morse"
-    ],
-    "description": "A simple tool for morse encoding and decoding",
-    "license": "MIT",
-    "web": "https://github.com/ph4mished/morse"
   },
   {
     "name": "tabulator",
@@ -941,40 +903,6 @@
     "description": "uleb128 decoding/encoding for Nim.",
     "license": "MIT",
     "web": "https://github.com/bk20x/uleb128"
-  },
-  {
-    "name": "huewheel",
-    "alias": "spectra"
-  },
-  {
-    "name": "spectra",
-    "url": "https://github.com/ph4mished/spectra",
-    "method": "git",
-    "tags": [
-      "cli",
-      "colorize",
-      "color",
-      "palettes",
-      "console",
-      "terminal"
-    ],
-    "description": "Spectra is a simple text coloring, styling and formatting library(terminal coloring).",
-    "license": "MIT",
-    "web": "https://github.com/ph4mished/spectra"
-  },
-  {
-    "name": "sparc",
-    "url": "https://github.com/ph4mished/sparc",
-    "method": "git",
-    "tags": [
-      "console",
-      "command-line",
-      "cli",
-      "parser"
-    ],
-    "description": "Schema Parser for Arguments and Commands.",
-    "license": "MIT",
-    "web": "https://github.com/ph4mished/sparc"
   },
   {
     "name": "yaclap",
@@ -1663,7 +1591,7 @@
   },
   {
     "name": "nimpretty_t",
-    "url": "https://github.com/tobealive/nimpretty_t",
+    "url": "https://github.com/ttytm/nimpretty_t",
     "method": "git",
     "tags": [
       "nimpretty",
@@ -1678,7 +1606,7 @@
     ],
     "description": "Use nimpretty with tab indentation.",
     "license": "MIT",
-    "web": "https://github.com/tobealive/nimpretty_t"
+    "web": "https://github.com/ttytm/nimpretty_t"
   },
   {
     "name": "webui",
@@ -1856,7 +1784,7 @@
   },
   {
     "name": "passy",
-    "url": "https://github.com/infinitybeond1/passy",
+    "url": "https://github.com/sharflare/passy",
     "method": "git",
     "tags": [
       "password",
@@ -1866,7 +1794,7 @@
     ],
     "description": "A fast little password generator",
     "license": "GPL3",
-    "web": "https://github.com/infinitybeond1/passy"
+    "web": "https://github.com/sharflare/passy"
   },
   {
     "name": "entgrep",
@@ -2167,7 +2095,7 @@
   },
   {
     "name": "geminim",
-    "url": "https://github.com/IDF31/geminim",
+    "url": "https://github.com/ardek66/geminim",
     "license": "BSD-2",
     "method": "git",
     "tags": [
@@ -2199,7 +2127,7 @@
   },
   {
     "name": "nimchromepath",
-    "url": "https://github.com/felipetesc/NimChromePath",
+    "url": "https://github.com/ftoraur/NimChromePath",
     "method": "git",
     "tags": [
       "chrome",
@@ -2208,8 +2136,8 @@
     ],
     "description": "Thin lib to find if chrome exists on Windows, Mac, or Linux.",
     "license": "MIT",
-    "web": "https://github.com/felipetesc/NimChromePath",
-    "doc": "https://github.com/felipetesc/NimChromePath"
+    "web": "https://github.com/ftoraur/NimChromePath",
+    "doc": "https://github.com/ftoraur/NimChromePath"
   },
   {
     "name": "nimbitarray",
@@ -2903,23 +2831,6 @@
     "description": "A high-level GLFW 3 wrapper",
     "license": "MIT",
     "web": "https://github.com/johnnovak/nim-glfw"
-  },
-  {
-    "name": "nim-ao",
-    "alias": "ao"
-  },
-  {
-    "name": "ao",
-    "url": "https://github.com/ephja/nim-ao",
-    "method": "git",
-    "tags": [
-      "library",
-      "audio",
-      "deleted"
-    ],
-    "description": "A high-level libao wrapper",
-    "license": "MIT",
-    "web": "https://github.com/ephja/nim-ao"
   },
   {
     "name": "termbox",
@@ -4009,7 +3920,7 @@
   },
   {
     "name": "bcrypt",
-    "url": "https://github.com/ithkuil/bcryptnim/",
+    "url": "https://github.com/runvnc/bcryptnim",
     "method": "git",
     "tags": [
       "hash",
@@ -4020,7 +3931,7 @@
     ],
     "description": "Wraps the bcrypt (blowfish) library for creating encrypted hashes (useful for passwords)",
     "license": "BSD",
-    "web": "https://www.github.com/ithkuil/bcryptnim/"
+    "web": "https://github.com/runvnc/bcryptnim"
   },
   {
     "name": "opencl",
@@ -4089,7 +4000,7 @@
   },
   {
     "name": "redissessions",
-    "url": "https://github.com/ithkuil/redissessions/",
+    "url": "https://github.com/runvnc/redissessions",
     "method": "git",
     "tags": [
       "jester",
@@ -4098,7 +4009,7 @@
     ],
     "description": "Redis-backed sessions for jester",
     "license": "MIT",
-    "web": "https://github.com/ithkuil/redissessions/"
+    "web": "https://github.com/runvnc/redissessions"
   },
   {
     "name": "horde3d",
@@ -4661,7 +4572,7 @@
   },
   {
     "name": "openssl_evp",
-    "url": "https://github.com/cowboy-coders/nim-openssl-evp",
+    "url": "https://github.com/jovial/nim-openssl-evp",
     "method": "git",
     "tags": [
       "library",
@@ -4670,7 +4581,7 @@
     ],
     "description": "Wrapper for OpenSSL's EVP interface",
     "license": "OpenSSL and SSLeay",
-    "web": "https://github.com/cowboy-coders/nim-openssl-evp"
+    "web": "https://github.com/jovial/nim-openssl-evp"
   },
   {
     "name": "monad",
@@ -4760,7 +4671,7 @@
   },
   {
     "name": "easy_bcrypt",
-    "url": "https://github.com/Akito13/easy-bcrypt.git",
+    "url": "https://github.com/theAkito/easy-bcrypt",
     "method": "git",
     "tags": [
       "hash",
@@ -4773,7 +4684,7 @@
   },
   {
     "name": "libclang",
-    "url": "https://github.com/cowboy-coders/nim-libclang.git",
+    "url": "https://github.com/jovial/nim-libclang",
     "method": "git",
     "tags": [
       "wrapper",
@@ -4782,7 +4693,7 @@
     ],
     "description": "wrapper for libclang (the C-interface of the clang LLVM frontend)",
     "license": "MIT",
-    "web": "https://github.com/cowboy-coders/nim-libclang"
+    "web": "https://github.com/jovial/nim-libclang"
   },
   {
     "name": "nim-libclang",
@@ -5460,7 +5371,7 @@
   },
   {
     "name": "geocoding",
-    "url": "https://github.com/saratchandra92/nim-geocoding",
+    "url": "https://github.com/iamd3vil/nim-geocoding",
     "method": "git",
     "tags": [
       "library",
@@ -5469,7 +5380,7 @@
     ],
     "description": "A simple library for Google Maps Geocoding API",
     "license": "MIT",
-    "web": "https://github.com/saratchandra92/nim-geocoding"
+    "web": "https://github.com/iamd3vil/nim-geocoding"
   },
   {
     "name": "io-gles",
@@ -5595,7 +5506,7 @@
   },
   {
     "name": "linenoise",
-    "url": "https://github.com/fallingduck/linenoise-nim",
+    "url": "https://github.com/jackvandrunen/linenoise-nim",
     "method": "git",
     "tags": [
       "linenoise",
@@ -5606,7 +5517,7 @@
     ],
     "description": "Wrapper for linenoise, a free, self-contained alternative to GNU readline.",
     "license": "BSD",
-    "web": "https://github.com/fallingduck/linenoise-nim"
+    "web": "https://github.com/jackvandrunen/linenoise-nim"
   },
   {
     "name": "struct",
@@ -5797,7 +5708,7 @@
   },
   {
     "name": "asyncpythonfile",
-    "url": "https://github.com/fallingduck/asyncpythonfile-nim",
+    "url": "https://github.com/jackvandrunen/asyncpythonfile-nim",
     "method": "git",
     "tags": [
       "async",
@@ -5809,7 +5720,7 @@
     ],
     "description": "High level, asynchronous file API mimicking Python's file interface.",
     "license": "ISC",
-    "web": "https://github.com/fallingduck/asyncpythonfile-nim"
+    "web": "https://github.com/jackvandrunen/asyncpythonfile-nim"
   },
   {
     "name": "nimfuzz",
@@ -5842,7 +5753,7 @@
   },
   {
     "name": "sequester",
-    "url": "https://github.com/fallingduck/sequester",
+    "url": "https://github.com/jackvandrunen/sequester",
     "method": "git",
     "tags": [
       "library",
@@ -5854,11 +5765,11 @@
     ],
     "description": "Library for converting sequences to strings. Also has PHP-inspired explode and implode procs.",
     "license": "ISC",
-    "web": "https://github.com/fallingduck/sequester"
+    "web": "https://github.com/jackvandrunen/sequester"
   },
   {
     "name": "options",
-    "url": "https://github.com/fallingduck/options-nim",
+    "url": "https://github.com/jackvandrunen/options-nim",
     "method": "git",
     "tags": [
       "library",
@@ -5868,7 +5779,7 @@
     ],
     "description": "Temporary package to fix broken code in 0.11.2 stable.",
     "license": "MIT",
-    "web": "https://github.com/fallingduck/options-nim"
+    "web": "https://github.com/jackvandrunen/options-nim"
   },
   {
     "name": "oldwinapi",
@@ -7609,20 +7520,6 @@
     "web": "https://github.com/OpenSystemsLab/jsmn.nim"
   },
   {
-    "name": "mangle",
-    "url": "https://github.com/baabelfish/mangle",
-    "method": "git",
-    "tags": [
-      "functional",
-      "iterators",
-      "lazy",
-      "library"
-    ],
-    "description": "Yet another iterator library",
-    "license": "MIT",
-    "web": "https://github.com/baabelfish/mangle"
-  },
-  {
     "name": "nimshell",
     "url": "https://github.com/vegansk/nimshell",
     "method": "git",
@@ -8349,7 +8246,7 @@
   },
   {
     "name": "bgfx",
-    "url": "https://github.com/Halsys/nim-bgfx",
+    "url": "https://github.com/auRose94/nim-bgfx",
     "method": "git",
     "tags": [
       "wrapper",
@@ -8361,7 +8258,7 @@
     ],
     "description": "BGFX wrapper for the nim programming language.",
     "license": "BSD2",
-    "web": "https://github.com/Halsys/nim-bgfx"
+    "web": "https://github.com/auRose94/nim-bgfx"
   },
   {
     "name": "json_builder",
@@ -8467,7 +8364,7 @@
   },
   {
     "name": "Remotery",
-    "url": "https://github.com/Halsys/Nim-Remotery",
+    "url": "https://github.com/auRose94/Nim-Remotery",
     "method": "git",
     "tags": [
       "wrapper",
@@ -8478,7 +8375,7 @@
     ],
     "description": "Nim wrapper for (and with) Celtoys's Remotery",
     "license": "Apache License 2.0",
-    "web": "https://github.com/Halsys/Nim-Remotery"
+    "web": "https://github.com/auRose94/Nim-Remotery"
   },
   {
     "name": "picohttpparser",
@@ -8595,7 +8492,7 @@
   },
   {
     "name": "SDF",
-    "url": "https://github.com/Halsys/SDF.nim",
+    "url": "https://github.com/auRose94/SDF.nim",
     "method": "git",
     "tags": [
       "sdf",
@@ -8608,7 +8505,7 @@
     ],
     "description": "Signed Distance Field builder for contour texturing in Nim",
     "license": "MIT",
-    "web": "https://github.com/Halsys/SDF.nim"
+    "web": "https://github.com/auRose94/SDF.nim"
   },
   {
     "name": "WebGL",
@@ -8734,35 +8631,6 @@
     "web": "https://github.com/FedericoCeratto/nim-mmgeoip"
   },
   {
-    "name": "libjwt",
-    "url": "https://github.com/nimscale/nim-libjwt",
-    "method": "git",
-    "tags": [
-      "jwt",
-      "libjwt",
-      "deleted"
-    ],
-    "description": "Bindings for libjwt",
-    "license": "LGPLv2.1",
-    "web": "https://github.com/nimscale/nim-libjwt"
-  },
-  {
-    "name": "forestdb",
-    "url": "https://github.com/nimscale/forestdb",
-    "method": "git",
-    "tags": [
-      "library",
-      "bTree",
-      "HB+-Trie",
-      "db",
-      "forestdb",
-      "deleted"
-    ],
-    "description": "ForestDB is fast key-value storage engine that is based on a Hierarchical B+-Tree based Trie, or HB+-Trie.",
-    "license": "Apache License 2.0",
-    "web": "https://github.com/nimscale/forestdb"
-  },
-  {
     "name": "nimbox",
     "url": "https://github.com/dom96/nimbox",
     "method": "git",
@@ -8837,7 +8705,7 @@
   },
   {
     "name": "waku",
-    "url": "https://github.com/waku-org/nwaku",
+    "url": "https://github.com/logos-messaging/logos-delivery",
     "method": "git",
     "tags": [
       "peet-to-peer",
@@ -8849,7 +8717,7 @@
     ],
     "description": "Implementation of the Waku protocol",
     "license": "Apache License 2.0",
-    "web": "https://github.com/waku-org/nwaku"
+    "web": "https://github.com/logos-messaging/logos-delivery"
   },
   {
     "name": "dnsdisc",
@@ -9191,7 +9059,7 @@
   },
   {
     "name": "libp2pdht",
-    "url": "https://github.com/codex-storage/nim-codex-dht",
+    "url": "https://github.com/logos-storage/logos-storage-nim-dht",
     "method": "git",
     "tags": [
       "library",
@@ -9202,7 +9070,7 @@
     ],
     "description": "DHT based on the libp2p Kademlia spec",
     "license": "Apache License 2.0",
-    "web": "https://github.com/codex-storage/nim-codex-dht"
+    "web": "https://github.com/logos-storage/logos-storage-nim-dht"
   },
   {
     "name": "nitro",
@@ -9420,19 +9288,6 @@
     "web": "https://github.com/iourinski/mutableseqs"
   },
   {
-    "name": "stor",
-    "url": "https://github.com/nimscale/stor",
-    "method": "git",
-    "tags": [
-      "storage",
-      "io",
-      "deleted"
-    ],
-    "description": "Efficient object storage system",
-    "license": "MIT",
-    "web": "https://github.com/nimscale/stor"
-  },
-  {
     "name": "linuxfb",
     "url": "https://github.com/luked99/linuxfb.nim",
     "method": "git",
@@ -9485,7 +9340,7 @@
   },
   {
     "name": "ArrayFireNim",
-    "url": "https://github.com/bitstormGER/ArrayFire-Nim",
+    "url": "https://github.com/bitstormFA/ArrayFire-Nim",
     "method": "git",
     "tags": [
       "array",
@@ -9496,7 +9351,7 @@
     ],
     "description": "A nim wrapper for ArrayFire",
     "license": "BSD",
-    "web": "https://github.com/bitstormGER/ArrayFire-Nim"
+    "web": "https://github.com/bitstormFA/ArrayFire-Nim"
   },
   {
     "name": "statsd_client",
@@ -9699,21 +9554,6 @@
     "web": "https://git.sr.ht/~ehmry/nim_imap"
   },
   {
-    "name": "isa",
-    "url": "https://github.com/nimscale/isa",
-    "method": "git",
-    "tags": [
-      "erasure",
-      "hash",
-      "crypto",
-      "compression",
-      "deleted"
-    ],
-    "description": "Binding for Intel Storage Acceleration library",
-    "license": "Apache License 2.0",
-    "web": "https://github.com/nimscale/isa"
-  },
-  {
     "name": "untar",
     "url": "https://github.com/dom96/untar",
     "method": "git",
@@ -9743,21 +9583,6 @@
     "web": "https://github.com/qqtop/nimcx"
   },
   {
-    "name": "dpdk",
-    "url": "https://github.com/nimscale/dpdk",
-    "method": "git",
-    "tags": [
-      "library",
-      "dpdk",
-      "packet",
-      "processing",
-      "deleted"
-    ],
-    "description": "Library for fast packet processing",
-    "license": "Apache License 2.0",
-    "web": "https://dpdk.org/"
-  },
-  {
     "name": "libserialport",
     "alias": "serial"
   },
@@ -9774,22 +9599,6 @@
     "description": "A library to operate serial ports using pure Nim.",
     "license": "BSD3",
     "web": "https://github.com/euantorano/serial.nim"
-  },
-  {
-    "name": "spdk",
-    "url": "https://github.com/nimscale/spdk.git",
-    "method": "git",
-    "tags": [
-      "library",
-      "SSD",
-      "NVME",
-      "io",
-      "storage",
-      "deleted"
-    ],
-    "description": "The Storage Performance Development Kit(SPDK) provides a set of tools and libraries for writing high performance, scalable, user-mode storage applications.",
-    "license": "MIT",
-    "web": "https://github.com/nimscale/spdk.git"
   },
   {
     "name": "NimData",
@@ -10489,7 +10298,7 @@
   },
   {
     "name": "nigui",
-    "url": "https://github.com/trustable-code/NiGui",
+    "url": "https://github.com/simonkrauter/NiGui",
     "method": "git",
     "tags": [
       "gui",
@@ -10498,7 +10307,7 @@
     ],
     "description": "NiGui is a cross-platform, desktop GUI toolkit using native widgets.",
     "license": "MIT",
-    "web": "https://github.com/trustable-code/NiGui"
+    "web": "https://github.com/simonkrauter/NiGui"
   },
   {
     "name": "currying",
@@ -11407,49 +11216,6 @@
     "web": "https://github.com/jxy/metatools"
   },
   {
-    "name": "pdcurses",
-    "url": "https://github.com/lcrees/pdcurses",
-    "method": "git",
-    "tags": [
-      "pdcurses",
-      "curses",
-      "console",
-      "gui",
-      "deleted"
-    ],
-    "description": "Nim wrapper for PDCurses",
-    "license": "MIT",
-    "web": "https://github.com/lcrees/pdcurses"
-  },
-  {
-    "name": "libuv",
-    "url": "https://github.com/lcrees/libuv",
-    "method": "git",
-    "tags": [
-      "libuv",
-      "wrapper",
-      "node",
-      "networking",
-      "deleted"
-    ],
-    "description": "libuv bindings for Nim",
-    "license": "MIT",
-    "web": "https://github.com/lcrees/libuv"
-  },
-  {
-    "name": "romans",
-    "url": "https://github.com/lcrees/romans",
-    "method": "git",
-    "tags": [
-      "roman",
-      "numerals",
-      "deleted"
-    ],
-    "description": "Conversion between integers and Roman numerals",
-    "license": "MIT",
-    "web": "https://github.com/lcrees/romans"
-  },
-  {
     "name": "simpleAST",
     "url": "https://github.com/lguzzon-NIM/simpleAST",
     "method": "git",
@@ -11557,21 +11323,6 @@
     "description": "Database schema migration library for Nim language.",
     "license": "MIT",
     "web": "https://github.com/vegansk/dbschema"
-  },
-  {
-    "name": "gentabs",
-    "url": "https://github.com/lcrees/gentabs",
-    "method": "git",
-    "tags": [
-      "table",
-      "string",
-      "key",
-      "value",
-      "deleted"
-    ],
-    "description": "Efficient hash table that is a key-value mapping (removed from stdlib)",
-    "license": "MIT",
-    "web": "https://github.com/lcrees/gentabs"
   },
   {
     "name": "libgraph",
@@ -11897,7 +11648,7 @@
   },
   {
     "name": "breeze",
-    "url": "https://github.com/alehander42/breeze",
+    "url": "https://github.com/alehander92/breeze",
     "method": "git",
     "tags": [
       "dsl",
@@ -11906,7 +11657,7 @@
     ],
     "description": "A dsl for writing macros in Nim",
     "license": "MIT",
-    "web": "https://github.com/alehander42/breeze"
+    "web": "https://github.com/alehander92/breeze"
   },
   {
     "name": "joyent_http_parser",
@@ -12651,7 +12402,7 @@
   },
   {
     "name": "nimpb",
-    "url": "https://github.com/oswjk/nimpb",
+    "url": "https://github.com/oskaritimperi/nimpb",
     "method": "git",
     "tags": [
       "serialization",
@@ -12661,11 +12412,11 @@
     ],
     "description": "A Protocol Buffers library for Nim",
     "license": "MIT",
-    "web": "https://github.com/oswjk/nimpb"
+    "web": "https://github.com/oskaritimperi/nimpb"
   },
   {
     "name": "nimpb_protoc",
-    "url": "https://github.com/oswjk/nimpb_protoc",
+    "url": "https://github.com/oskaritimperi/nimpb_protoc",
     "method": "git",
     "tags": [
       "serialization",
@@ -12674,7 +12425,7 @@
     ],
     "description": "Protocol Buffers compiler support package for nimpb",
     "license": "MIT",
-    "web": "https://github.com/oswjk/nimpb_protoc"
+    "web": "https://github.com/oskaritimperi/nimpb_protoc"
   },
   {
     "name": "strunicode",
@@ -12878,19 +12629,6 @@
     "web": "https://github.com/juancarlospaco/nim-osutil"
   },
   {
-    "name": "binance",
-    "url": "https://github.com/Imperator26/binance",
-    "method": "git",
-    "tags": [
-      "library",
-      "api",
-      "binance"
-    ],
-    "description": "A Nim library to access the Binance API.",
-    "license": "Apache License 2.0",
-    "web": "https://github.com/Imperator26/binance"
-  },
-  {
     "name": "jdec",
     "tags": [
       "json",
@@ -12987,7 +12725,7 @@
   },
   {
     "name": "unicode_numbers",
-    "url": "https://github.com/Aearnus/unicode_numbers",
+    "url": "https://github.com/DataKinds/unicode_numbers",
     "method": "git",
     "tags": [
       "library",
@@ -12997,7 +12735,7 @@
     ],
     "description": "Converts a number into a specially formatted Unicode string",
     "license": "MIT",
-    "web": "https://github.com/Aearnus/unicode_numbers"
+    "web": "https://github.com/DataKinds/unicode_numbers"
   },
   {
     "name": "glob",
@@ -13507,7 +13245,7 @@
   },
   {
     "name": "duktape",
-    "url": "https://github.com/manguluka/duktape-nim",
+    "url": "https://github.com/bingX4devX/duktape-nim",
     "method": "git",
     "tags": [
       "js",
@@ -13518,7 +13256,7 @@
     ],
     "description": "wrapper for the Duktape embeddable Javascript engine",
     "license": "MIT",
-    "web": "https://github.com/manguluka/duktape-nim"
+    "web": "https://github.com/bingX4devX/duktape-nim"
   },
   {
     "name": "polypbren",
@@ -13654,14 +13392,14 @@
   },
   {
     "name": "nmiline",
-    "url": "https://github.com/mzteruru52/NmiLine",
+    "url": "https://github.com/Lintfy/NmiLine",
     "method": "git",
     "tags": [
       "graph"
     ],
     "description": "Plotting tool using NiGui",
     "license": "MIT",
-    "web": "https://github.com/mzteruru52/NmiLine"
+    "web": "https://github.com/Lintfy/NmiLine"
   },
   {
     "name": "c_alikes",
@@ -15424,7 +15162,7 @@
   },
   {
     "name": "replim",
-    "url": "https://github.com/gmshiba/replim",
+    "url": "https://github.com/mtshiba/replim",
     "method": "git",
     "tags": [
       "repl",
@@ -15433,7 +15171,7 @@
     ],
     "description": "most quick REPL of nim",
     "license": "MIT",
-    "web": "https://github.com/gmshiba/replim"
+    "web": "https://github.com/mtshiba/replim"
   },
   {
     "name": "nish",
@@ -15490,7 +15228,7 @@
   },
   {
     "name": "gara",
-    "url": "https://github.com/alehander42/gara",
+    "url": "https://github.com/alehander92/gara",
     "method": "git",
     "tags": [
       "nim",
@@ -15498,7 +15236,7 @@
     ],
     "description": "A pattern matching library",
     "license": "MIT",
-    "web": "https://github.com/alehander42/gara"
+    "web": "https://github.com/alehander92/gara"
   },
   {
     "name": "ws",
@@ -15698,7 +15436,7 @@
   },
   {
     "name": "nsh",
-    "url": "https://github.com/gmshiba/nish",
+    "url": "https://github.com/mtshiba/nsh",
     "method": "git",
     "tags": [
       "shell",
@@ -15706,7 +15444,7 @@
     ],
     "description": "nsh: Nim SHell(cross platform)",
     "license": "MIT",
-    "web": "https://github.com/gmshiba/nish"
+    "web": "https://github.com/mtshiba/nsh"
   },
   {
     "name": "nimfastText",
@@ -16153,21 +15891,6 @@
     "web": "https://github.com/c-blake/suggest.git"
   },
   {
-    "name": "gurl",
-    "url": "https://github.com/MaxUNof/gurl",
-    "method": "git",
-    "tags": [
-      "tags",
-      "http",
-      "generating",
-      "url",
-      "deleted"
-    ],
-    "description": "A little lib for generating URL with args.",
-    "license": "MIT",
-    "web": "https://github.com/MaxUNof/gurl"
-  },
-  {
     "name": "wren",
     "url": "https://github.com/geotre/wren",
     "method": "git",
@@ -16287,7 +16010,7 @@
   },
   {
     "name": "nimhq",
-    "url": "https://github.com/sillibird/nimhq",
+    "url": "https://github.com/bird/nimhq",
     "method": "git",
     "tags": [
       "library",
@@ -16296,11 +16019,11 @@
     ],
     "description": "HQ Trivia API wrapper for Nim",
     "license": "MIT",
-    "web": "https://github.com/sillibird/nimhq"
+    "web": "https://github.com/bird/nimhq"
   },
   {
     "name": "binio",
-    "url": "https://github.com/Riderfighter/binio",
+    "url": "https://github.com/gabearro/binio",
     "method": "git",
     "tags": [
       "structured",
@@ -16309,7 +16032,7 @@
     ],
     "description": "Package for packing and unpacking byte data",
     "license": "MIT",
-    "web": "https://github.com/Riderfighter/binio"
+    "web": "https://github.com/gabearro/binio"
   },
   {
     "name": "ladder",
@@ -16464,21 +16187,6 @@
     "description": "remarker_light is a command line tool for building a remark-based slideshow page very easily.",
     "license": "GPL-2.0",
     "web": "https://github.com/muxueqz/remarker_light"
-  },
-  {
-    "name": "nim-nmap",
-    "url": "https://github.com/blmvxer/nim-nmap",
-    "method": "git",
-    "tags": [
-      "nmap",
-      "networking",
-      "network mapper",
-      "blmvxer",
-      "deleted"
-    ],
-    "description": "A pure implementaion of nmap for nim.",
-    "license": "MIT",
-    "web": "https://github.com/blmvxer/nim-nmap"
   },
   {
     "name": "libravatar",
@@ -16695,7 +16403,7 @@
   },
   {
     "name": "luhncheck",
-    "url": "https://github.com/sillibird/luhncheck",
+    "url": "https://github.com/bird/luhncheck",
     "method": "git",
     "tags": [
       "library",
@@ -16703,7 +16411,7 @@
     ],
     "description": "Implementation of Luhn algorithm in nim.",
     "license": "MIT",
-    "web": "https://github.com/sillibird/luhncheck"
+    "web": "https://github.com/bird/luhncheck"
   },
   {
     "name": "nim-libgd",
@@ -17242,7 +16950,7 @@
   },
   {
     "name": "rapid",
-    "url": "https://github.com/liquid600pgm/rapid",
+    "url": "https://github.com/liquidev/rapid",
     "method": "git",
     "tags": [
       "game",
@@ -17253,7 +16961,7 @@
     ],
     "description": "A game engine for rapid development and easy prototyping",
     "license": "MIT",
-    "web": "https://github.com/liquid600pgm/rapid"
+    "web": "https://github.com/liquidev/rapid"
   },
   {
     "name": "gnutls",
@@ -17313,7 +17021,7 @@
   },
   {
     "name": "nerve",
-    "url": "https://github.com/nepeckman/nerve-rpc",
+    "url": "https://github.com/vepeckman/nerve-rpc",
     "method": "git",
     "tags": [
       "rpc",
@@ -17325,7 +17033,7 @@
     ],
     "description": "A RPC framework for building web APIs",
     "license": "MIT",
-    "web": "https://github.com/nepeckman/nerve-rpc"
+    "web": "https://github.com/vepeckman/nerve-rpc"
   },
   {
     "name": "lolcat",
@@ -17948,7 +17656,7 @@
   },
   {
     "name": "c4",
-    "url": "https://github.com/c0ntribut0r/cat-400",
+    "url": "https://github.com/ksn-00/cat-400",
     "method": "git",
     "tags": [
       "game",
@@ -17958,8 +17666,8 @@
     ],
     "description": "Game framework, modular and extensible",
     "license": "MPL-2.0",
-    "web": "https://github.com/c0ntribut0r/cat-400",
-    "doc": "https://github.com/c0ntribut0r/cat-400/tree/master/docs/tutorials"
+    "web": "https://github.com/ksn-00/cat-400",
+    "doc": "https://github.com/ksn-00/cat-400"
   },
   {
     "name": "numericalnim",
@@ -18168,7 +17876,7 @@
   },
   {
     "name": "fletcher",
-    "url": "https://github.com/Akito13/nim-fletcher",
+    "url": "https://github.com/theAkito/nim-fletcher",
     "method": "git",
     "tags": [
       "algorithm",
@@ -18181,7 +17889,7 @@
     ],
     "description": "Implementation of the Fletcher checksum algorithm.",
     "license": "GPLv3+",
-    "web": "https://github.com/Akito13/nim-fletcher"
+    "web": "https://github.com/theAkito/nim-fletcher"
   },
   {
     "name": "Xors3D",
@@ -18366,7 +18074,7 @@
   },
   {
     "name": "nimga",
-    "url": "https://github.com/toshikiohnogi/nimga",
+    "url": "https://github.com/toshikionogi/nimga",
     "method": "git",
     "tags": [
       "GeneticAlgorithm",
@@ -18374,7 +18082,7 @@
     ],
     "description": "Genetic Algorithm Library for Nim.",
     "license": "MIT",
-    "web": "https://github.com/toshikiohnogi/nimga"
+    "web": "https://github.com/toshikionogi/nimga"
   },
   {
     "name": "foreach",
@@ -18415,19 +18123,6 @@
     "description": "A command that to read novel on terminal",
     "license": "MIT",
     "web": "https://github.com/jiro4989/termnovel"
-  },
-  {
-    "name": "htmlview",
-    "url": "https://github.com/yuchunzhou/htmlview",
-    "method": "git",
-    "tags": [
-      "html",
-      "browser",
-      "deleted"
-    ],
-    "description": "View the offline or online html page in browser",
-    "license": "MIT",
-    "web": "https://github.com/yuchunzhou/htmlview"
   },
   {
     "name": "tcping",
@@ -18624,7 +18319,7 @@
   },
   {
     "name": "nimlevenshtein",
-    "url": "https://github.com/oswjk/nimlevenshtein",
+    "url": "https://github.com/oskaritimperi/nimlevenshtein",
     "method": "git",
     "tags": [
       "levenshtein",
@@ -19351,7 +19046,7 @@
   },
   {
     "name": "euwren",
-    "url": "https://github.com/liquid600pgm/euwren",
+    "url": "https://github.com/liquidev/euwren",
     "method": "git",
     "tags": [
       "wren",
@@ -19362,7 +19057,7 @@
     ],
     "description": "High-level Wren wrapper",
     "license": "MIT",
-    "web": "https://github.com/liquid600pgm/euwren"
+    "web": "https://github.com/liquidev/euwren"
   },
   {
     "name": "leveldb",
@@ -19616,7 +19311,7 @@
   },
   {
     "name": "rdgui",
-    "url": "https://github.com/liquid600pgm/rdgui",
+    "url": "https://github.com/liquidev/rdgui",
     "method": "git",
     "tags": [
       "modular",
@@ -19626,7 +19321,7 @@
     ],
     "description": "A modular GUI toolkit for rapid",
     "license": "MIT",
-    "web": "https://github.com/liquid600pgm/rdgui"
+    "web": "https://github.com/liquidev/rdgui"
   },
   {
     "name": "asciitype",
@@ -19872,7 +19567,7 @@
   },
   {
     "name": "anycase",
-    "url": "https://github.com/lamartire/anycase",
+    "url": "https://github.com/epszaw/anycase",
     "method": "git",
     "tags": [
       "camelcase",
@@ -19882,7 +19577,7 @@
     ],
     "description": "Convert strings to any case",
     "license": "MIT",
-    "web": "https://github.com/lamartire/anycase"
+    "web": "https://github.com/epszaw/anycase"
   },
   {
     "name": "libbacktrace",
@@ -20423,7 +20118,7 @@
   },
   {
     "name": "allographer",
-    "url": "https://github.com/itsumura-h/nim-allographer",
+    "url": "https://github.com/dumblepy/nim-allographer",
     "method": "git",
     "tags": [
       "database",
@@ -20436,7 +20131,7 @@
     ],
     "description": "A Nim query builder library inspired by Laravel/PHP and Orator/Python",
     "license": "MIT",
-    "web": "https://github.com/itsumura-h/nim-allographer"
+    "web": "https://github.com/dumblepy/nim-allographer"
   },
   {
     "name": "euphony",
@@ -20667,7 +20362,7 @@
   },
   {
     "name": "delight",
-    "url": "https://github.com/liquid600pgm/delight",
+    "url": "https://github.com/liquidev/delight",
     "method": "git",
     "tags": [
       "raycasting",
@@ -20677,7 +20372,7 @@
     ],
     "description": "Engine-agnostic library for computing 2D raycasted lights",
     "license": "MIT",
-    "web": "https://github.com/liquid600pgm/delight"
+    "web": "https://github.com/liquidev/delight"
   },
   {
     "name": "nimsuite",
@@ -22038,7 +21733,7 @@
   },
   {
     "name": "stalinsort",
-    "url": "https://github.com/tonogram/stalinsort",
+    "url": "https://github.com/possdog/stalinsort",
     "method": "git",
     "tags": [
       "algorithm",
@@ -22046,7 +21741,7 @@
     ],
     "description": "A Nim implementation of the Stalin Sort algorithm.",
     "license": "CC0-1.0",
-    "web": "https://github.com/tonogram/stalinsort"
+    "web": "https://github.com/possdog/stalinsort"
   },
   {
     "name": "finder",
@@ -22064,7 +21759,7 @@
   },
   {
     "name": "huffman",
-    "url": "https://github.com/xzeshen/huffman",
+    "url": "https://github.com/ringabout/huffman",
     "method": "git",
     "tags": [
       "huffman",
@@ -22073,7 +21768,7 @@
     ],
     "description": "Huffman encode/decode for Nim.",
     "license": "Apache-2.0",
-    "web": "https://github.com/xzeshen/huffman"
+    "web": "https://github.com/ringabout/huffman"
   },
   {
     "name": "fusion",
@@ -22088,7 +21783,7 @@
   },
   {
     "name": "bio",
-    "url": "https://github.com/xzeshen/bio",
+    "url": "https://github.com/ringabout/bio",
     "method": "git",
     "tags": [
       "streams",
@@ -22096,7 +21791,7 @@
     ],
     "description": "Bytes utils for Nim.",
     "license": "Apache-2.0",
-    "web": "https://github.com/xzeshen/bio"
+    "web": "https://github.com/ringabout/bio"
   },
   {
     "name": "buffer",
@@ -22125,7 +21820,7 @@
   },
   {
     "name": "eventemitter",
-    "url": "https://github.com/al-bimani/eventemitter",
+    "url": "https://github.com/0cube1/eventemitter",
     "method": "git",
     "tags": [
       "eventemitter",
@@ -22135,7 +21830,7 @@
     ],
     "description": "event emitter for nim",
     "license": "MIT",
-    "web": "https://github.com/al-bimani/eventemitter"
+    "web": "https://github.com/0cube1/eventemitter"
   },
   {
     "name": "camelize",
@@ -22330,20 +22025,6 @@
     "web": "https://github.com/JohnAD/jestergeoip"
   },
   {
-    "name": "qeu",
-    "url": "https://github.com/hyu1996/qeu",
-    "method": "git",
-    "tags": [
-      "comparison",
-      "3-way comparison",
-      "three-way comparison",
-      "deleted"
-    ],
-    "description": "Functionality for compare two values",
-    "license": "MIT",
-    "web": "https://github.com/hyu1996/qeu"
-  },
-  {
     "name": "mccache",
     "url": "https://github.com/abbeymart/mccache-nim",
     "method": "git",
@@ -22424,23 +22105,6 @@
     "description": "A new awesome nimble package",
     "license": "MIT",
     "web": "https://github.com/bung87/tim_sort"
-  },
-  {
-    "name": "inumon",
-    "url": "https://github.com/dizzyliam/inumon",
-    "method": "git",
-    "tags": [
-      "abandoned",
-      "image",
-      "images",
-      "png",
-      "image manipulation",
-      "jpeg",
-      "jpg"
-    ],
-    "description": "A high-level image I/O and manipulation library for Nim.",
-    "license": "MPL 2.0",
-    "web": "https://github.com/dizzyliam/inumon"
   },
   {
     "name": "gerbil",
@@ -22601,7 +22265,7 @@
   },
   {
     "name": "nimviz",
-    "url": "https://github.com/Rekihyt/nimviz",
+    "url": "https://github.com/hugh-fox/nimviz",
     "method": "git",
     "tags": [
       "graphviz",
@@ -22610,7 +22274,7 @@
     ],
     "description": "A wrapper for the graphviz c api.",
     "license": "MIT",
-    "web": "https://github.com/Rekihyt/nimviz"
+    "web": "https://github.com/hugh-fox/nimviz"
   },
   {
     "name": "deepspeech",
@@ -22773,7 +22437,7 @@
   },
   {
     "name": "aglet",
-    "url": "https://github.com/liquid600pgm/aglet",
+    "url": "https://github.com/liquidev/aglet",
     "method": "git",
     "tags": [
       "graphics",
@@ -22783,7 +22447,7 @@
     ],
     "description": "A safe, high-level, optimized OpenGL wrapper",
     "license": "MIT",
-    "web": "https://github.com/liquid600pgm/aglet"
+    "web": "https://github.com/liquidev/aglet"
   },
   {
     "name": "nimcmaes",
@@ -22955,7 +22619,7 @@
   },
   {
     "name": "jeknil",
-    "url": "https://github.com/tonogram/jeknil",
+    "url": "https://github.com/possdog/jeknil",
     "method": "git",
     "tags": [
       "web",
@@ -22966,7 +22630,7 @@
     ],
     "description": "A blog post generator for people with priorities.",
     "license": "CC0-1.0",
-    "web": "https://github.com/tonogram/jeknil"
+    "web": "https://github.com/possdog/jeknil"
   },
   {
     "name": "mime",
@@ -22983,22 +22647,8 @@
     "web": "https://github.com/enthus1ast/nimMime"
   },
   {
-    "name": "Echon",
-    "url": "https://github.com/eXodiquas/Echon",
-    "method": "git",
-    "tags": [
-      "generative",
-      "l-system",
-      "fractal",
-      "art"
-    ],
-    "description": "A small package to create lindenmayer-systems or l-systems.",
-    "license": "MIT",
-    "web": "https://github.com/eXodiquas/Echon"
-  },
-  {
     "name": "nimrcon",
-    "url": "https://github.com/mcilya/nimrcon",
+    "url": "https://github.com/ada-af/nimrcon",
     "method": "git",
     "tags": [
       "rcon",
@@ -23007,7 +22657,7 @@
     ],
     "description": "Simple RCON client in Nim lang.",
     "license": "MIT",
-    "web": "https://github.com/mcilya/nimrcon"
+    "web": "https://github.com/ada-af/nimrcon"
   },
   {
     "name": "zfplugs",
@@ -23109,22 +22759,6 @@
     "description": "zopflipng-like png optimization",
     "license": "MIT",
     "web": "https://github.com/bung87/zopflipng"
-  },
-  {
-    "name": "ms",
-    "url": "https://github.com/fox-cat/ms",
-    "method": "git",
-    "tags": [
-      "library",
-      "time",
-      "format",
-      "ms",
-      "deleted"
-    ],
-    "description": "Convert various time formats to milliseconds",
-    "license": "MIT",
-    "web": "https://fox-cat.github.io/ms/",
-    "doc": "https://fox-cat.github.io/ms/"
   },
   {
     "name": "calendar",
@@ -23700,7 +23334,7 @@
   },
   {
     "name": "spinner",
-    "url": "https://github.com/tonogram/spinner",
+    "url": "https://github.com/possdog/spinner",
     "method": "git",
     "tags": [
       "ui",
@@ -23711,7 +23345,7 @@
     ],
     "description": "Prebuilt components for the Fidget GUI library.",
     "license": "MIT",
-    "web": "https://github.com/tonogram/spinner"
+    "web": "https://github.com/possdog/spinner"
   },
   {
     "name": "fsnotify",
@@ -23839,7 +23473,7 @@
   },
   {
     "name": "clapfn",
-    "url": "https://github.com/oliversandli/clapfn",
+    "url": "https://github.com/oliverdelancey/clapfn",
     "method": "git",
     "tags": [
       "cli",
@@ -23848,7 +23482,7 @@
     ],
     "description": "A fast and simple command line argument parser inspired by Python's argparse.",
     "license": "MIT",
-    "web": "https://github.com/oliversandli/clapfn"
+    "web": "https://github.com/oliverdelancey/clapfn"
   },
   {
     "name": "packets",
@@ -24023,7 +23657,7 @@
   },
   {
     "name": "nimpass",
-    "url": "https://github.com/xioren/NimPass",
+    "url": "https://github.com/vercingetorx/NimPass",
     "method": "git",
     "tags": [
       "password",
@@ -24035,7 +23669,7 @@
     ],
     "description": "quickly generate cryptographically secure passwords and phrases",
     "license": "MIT",
-    "web": "https://github.com/xioren/NimPass"
+    "web": "https://github.com/vercingetorx/NimPass"
   },
   {
     "name": "netTest",
@@ -24107,7 +23741,7 @@
   },
   {
     "name": "rabbit",
-    "url": "https://github.com/tonogram/rabbit",
+    "url": "https://github.com/possdog/rabbit",
     "method": "git",
     "tags": [
       "library",
@@ -24117,7 +23751,7 @@
     ],
     "description": "The Hundred Rabbits theme ecosystem brought to Nim.",
     "license": "MIT",
-    "web": "https://github.com/tonogram/rabbit"
+    "web": "https://github.com/possdog/rabbit"
   },
   {
     "name": "eachdo",
@@ -24482,7 +24116,7 @@
   },
   {
     "name": "colorizeEcho",
-    "url": "https://github.com/s3pt3mb3r/colorizeEcho",
+    "url": "https://github.com/vxcall/colorizeEcho",
     "method": "git",
     "tags": [
       "windows",
@@ -24493,7 +24127,7 @@
     ],
     "description": "colorizeEcho is a package which colorize echo message on Windows command prompt.",
     "license": "MIT",
-    "web": "https://github.com/s3pt3mb3r/colorizeEcho"
+    "web": "https://github.com/vxcall/colorizeEcho"
   },
   {
     "name": "latexdsl",
@@ -25033,7 +24667,7 @@
   },
   {
     "name": "syllables",
-    "url": "https://github.com/tonogram/nim-syllables",
+    "url": "https://github.com/possdog/nim-syllables",
     "method": "git",
     "tags": [
       "library",
@@ -25043,7 +24677,7 @@
     ],
     "description": "Syllable estimation for Nim.",
     "license": "MIT",
-    "web": "https://github.com/tonogram/nim-syllables"
+    "web": "https://github.com/possdog/nim-syllables"
   },
   {
     "name": "lazyseq",
@@ -25224,7 +24858,7 @@
   },
   {
     "name": "nauthy",
-    "url": "https://github.com/lzoz/nauthy",
+    "url": "https://github.com/cteea/nauthy",
     "method": "git",
     "tags": [
       "otp",
@@ -25234,11 +24868,11 @@
     ],
     "description": "Nim library for One Time Password verification and generation.",
     "license": "MIT",
-    "web": "https://github.com/lzoz/nauthy"
+    "web": "https://github.com/cteea/nauthy"
   },
   {
     "name": "host",
-    "url": "https://github.com/RainbowAsteroids/host",
+    "url": "https://github.com/micycle8778/host",
     "method": "git",
     "tags": [
       "web",
@@ -25248,7 +24882,7 @@
     ],
     "description": "A program to staticlly host files or directories over HTTP",
     "license": "GPL-3.0",
-    "web": "https://github.com/RainbowAsteroids/host"
+    "web": "https://github.com/micycle8778/host"
   },
   {
     "name": "gemini",
@@ -25430,7 +25064,7 @@
   },
   {
     "name": "meta",
-    "url": "https://github.com/RainbowAsteroids/meta",
+    "url": "https://github.com/micycle8778/meta",
     "method": "git",
     "tags": [
       "metadata",
@@ -25439,7 +25073,7 @@
     ],
     "description": "View and set the metadata for audio files",
     "license": "GPL-3.0-or-later",
-    "web": "https://github.com/RainbowAsteroids/meta"
+    "web": "https://github.com/micycle8778/meta"
   },
   {
     "name": "nimib",
@@ -25476,7 +25110,7 @@
   },
   {
     "name": "questionable",
-    "url": "https://github.com/codex-storage/questionable",
+    "url": "https://github.com/logos-storage/questionable",
     "method": "git",
     "tags": [
       "option",
@@ -25485,11 +25119,11 @@
     ],
     "description": "Elegant optional types",
     "license": "MIT",
-    "web": "https://github.com/markspanbroek/questionable"
+    "web": "https://github.com/logos-storage/questionable"
   },
   {
     "name": "tweens",
-    "url": "https://github.com/RainbowAsteroids/tweens",
+    "url": "https://github.com/micycle8778/tweens",
     "method": "git",
     "tags": [
       "tween",
@@ -25498,7 +25132,7 @@
     ],
     "description": "Basic tweening library for Nim",
     "license": "MIT",
-    "web": "https://github.com/RainbowAsteroids/tweens"
+    "web": "https://github.com/micycle8778/tweens"
   },
   {
     "name": "intervalsets",
@@ -25666,7 +25300,7 @@
   },
   {
     "name": "rn",
-    "url": "https://github.com/xioren/rn",
+    "url": "https://github.com/vercingetorx/rn",
     "method": "git",
     "tags": [
       "rename",
@@ -25675,7 +25309,7 @@
     ],
     "description": "minimal, performant mass file renamer",
     "license": "MIT",
-    "web": "https://github.com/xioren/rn"
+    "web": "https://github.com/vercingetorx/rn"
   },
   {
     "name": "newfix",
@@ -26149,7 +25783,7 @@
   },
   {
     "name": "hypixel",
-    "url": "https://github.com/tonogram/hypixel-nim",
+    "url": "https://github.com/possdog/hypixel-nim",
     "method": "git",
     "tags": [
       "api",
@@ -26160,7 +25794,7 @@
     ],
     "description": "The Hypixel API, in Nim.",
     "license": "MIT",
-    "web": "https://github.com/tonogram/hypixel-nim"
+    "web": "https://github.com/possdog/hypixel-nim"
   },
   {
     "name": "dik",
@@ -26207,14 +25841,14 @@
   },
   {
     "name": "interface_implements",
-    "url": "https://github.com/itsumura-h/nim-interface-implements",
+    "url": "https://github.com/dumblepy/nim-interface-implements",
     "method": "git",
     "tags": [
       "interface"
     ],
     "description": "implements macro creates toInterface proc.",
     "license": "MIT",
-    "web": "https://github.com/itsumura-h/nim-interface-implements"
+    "web": "https://github.com/dumblepy/nim-interface-implements"
   },
   {
     "name": "unalix",
@@ -26340,7 +25974,7 @@
   },
   {
     "name": "ass",
-    "url": "https://github.com/0kalekale/libass-nim",
+    "url": "https://github.com/hollowandforgotten/libass-nim",
     "license": "ISC",
     "tags": [
       "multimedia",
@@ -26394,7 +26028,7 @@
   },
   {
     "name": "hexclock",
-    "url": "https://github.com/RainbowAsteroids/hexclock",
+    "url": "https://github.com/micycle8778/hexclock",
     "method": "git",
     "tags": [
       "sdl",
@@ -26404,7 +26038,7 @@
     ],
     "description": "Hex clock made in SDL and Nim",
     "license": "GPL-3.0-only",
-    "web": "https://github.com/RainbowAsteroids/hexclock"
+    "web": "https://github.com/micycle8778/hexclock"
   },
   {
     "name": "redismodules",
@@ -26946,7 +26580,7 @@
   },
   {
     "name": "gnu",
-    "url": "https://github.com/tonogram/gnu",
+    "url": "https://github.com/possdog/gnu",
     "method": "git",
     "tags": [
       "gamedev",
@@ -26958,7 +26592,7 @@
     ],
     "description": "Godot-Nim Utility - Godot gamedev with Nim",
     "license": "MIT",
-    "web": "https://github.com/tonogram/gnu"
+    "web": "https://github.com/possdog/gnu"
   },
   {
     "name": "ballpark",
@@ -27059,7 +26693,7 @@
   },
   {
     "name": "oolib",
-    "url": "https://github.com/Glasses-Neo/OOlib",
+    "url": "https://github.com/glassesneo/OOlib",
     "method": "git",
     "tags": [
       "oop",
@@ -27067,7 +26701,7 @@
     ],
     "description": "A nimble package which provides user-defined types, procedures, etc...",
     "license": "WTFPL",
-    "web": "https://github.com/Glasses-Neo/OOlib"
+    "web": "https://github.com/glassesneo/OOlib"
   },
   {
     "name": "commandant",
@@ -27111,20 +26745,6 @@
     "description": "Convert numbers to words",
     "license": "MIT",
     "web": "https://github.com/thisago/numToWord"
-  },
-  {
-    "name": "bs",
-    "url": "https://github.com/maubg-debug/build-sys",
-    "method": "git",
-    "tags": [
-      "bs",
-      "build-system",
-      "system",
-      "build"
-    ],
-    "description": "A good alternative to Makefile.",
-    "license": "MIT",
-    "web": "https://github.com/maubg-debug/build-sys"
   },
   {
     "name": "kombinator",
@@ -27915,17 +27535,6 @@
     "web": "https://github.com/prettybauble/prettyclr"
   },
   {
-    "name": "flower",
-    "url": "https://github.com/dizzyliam/flower",
-    "method": "git",
-    "tags": [
-      "set"
-    ],
-    "description": "A pure Nim bloom filter.",
-    "license": "MIT",
-    "web": "https://github.com/dizzyliam/flower"
-  },
-  {
     "name": "prettyvec",
     "url": "https://github.com/prettybauble/prettyvec",
     "method": "git",
@@ -27983,7 +27592,7 @@
   },
   {
     "name": "honeycomb",
-    "url": "https://github.com/KatrinaKitten/honeycomb",
+    "url": "https://github.com/kgscialdone/honeycomb",
     "method": "git",
     "tags": [
       "parsing",
@@ -27992,7 +27601,7 @@
     ],
     "description": "A dead simple, no-nonsense parser combinator library written in pure Nim.",
     "license": "MPL-2.0",
-    "web": "https://github.com/KatrinaKitten/honeycomb"
+    "web": "https://github.com/kgscialdone/honeycomb"
   },
   {
     "name": "preprod",
@@ -28030,19 +27639,6 @@
     "description": "ImGui Frontend for Nimble",
     "license": "MIT",
     "web": "https://github.com/qb-0/NimbleImGui"
-  },
-  {
-    "name": "tome",
-    "url": "https://github.com/dizzyliam/tome",
-    "method": "git",
-    "tags": [
-      "nlp",
-      "language",
-      "ml"
-    ],
-    "description": "A natural language library.",
-    "license": "MIT",
-    "web": "https://github.com/dizzyliam/tome"
   },
   {
     "name": "opussum",
@@ -28166,7 +27762,7 @@
   },
   {
     "name": "astdot",
-    "url": "https://github.com/Rekihyt/astdot",
+    "url": "https://github.com/hugh-fox/astdot",
     "method": "git",
     "tags": [
       "ast",
@@ -28176,7 +27772,7 @@
     ],
     "description": "Prints a dot graph of a nim ast dumped using the `dumpTree` macro.",
     "license": "MIT",
-    "web": "https://github.com/Rekihyt/astdot"
+    "web": "https://github.com/hugh-fox/astdot"
   },
   {
     "name": "nimkov",
@@ -28416,24 +28012,6 @@
     "web": "https://github.com/rockcavera/nim-mdlldk"
   },
   {
-    "name": "psy",
-    "url": "https://github.com/psypac/psypac",
-    "method": "git",
-    "tags": [
-      "php-development",
-      "php",
-      "psy",
-      "psypac",
-      "cli",
-      "developer-tools",
-      "composer-alternative",
-      "deleted"
-    ],
-    "description": "A fast, multi-threading and disk space efficient package manager for PHP development and production environments",
-    "license": "GPL-3.0-or-later",
-    "web": "https://github.com/psypac/psypac"
-  },
-  {
     "name": "uuid4",
     "url": "https://github.com/vtbassmatt/nim-uuid4",
     "method": "git",
@@ -28534,7 +28112,7 @@
   },
   {
     "name": "crowncalc",
-    "url": "https://github.com/RainbowAsteroids/crowncalc",
+    "url": "https://github.com/micycle8778/crowncalc",
     "method": "git",
     "tags": [
       "calculator",
@@ -28543,7 +28121,7 @@
     ],
     "description": "Basic calculator in Nim",
     "license": "MIT",
-    "web": "https://github.com/RainbowAsteroids/crowncalc"
+    "web": "https://github.com/micycle8778/crowncalc"
   },
   {
     "name": "packedArgs",
@@ -28562,7 +28140,7 @@
   },
   {
     "name": "nim_chacha20_poly1305",
-    "url": "https://github.com/lantos-lgtm/nim_chacha20_poly1305",
+    "url": "https://github.com/lantos1618/nim_chacha20_poly1305",
     "method": "git",
     "tags": [
       "encryption",
@@ -28575,7 +28153,7 @@
     ],
     "description": "xchacha20_poly1305, chacha20, poly1305",
     "license": "MIT",
-    "web": "https://github.com/lantos-lgtm/nim_chacha20_poly1305"
+    "web": "https://github.com/lantos1618/nim_chacha20_poly1305"
   },
   {
     "name": "otplib",
@@ -28833,20 +28411,6 @@
     "description": "A filtering SOCKS proxy server and client library written in nim.",
     "license": "MIT",
     "web": "https://github.com/enthus1ast/nimSocks"
-  },
-  {
-    "name": "run_exe",
-    "url": "https://github.com/V0idMatr1x/run_exe",
-    "method": "git",
-    "tags": [
-      "lib",
-      "osproc",
-      "subprocess",
-      "dsl"
-    ],
-    "description": "A Scripting ToolBox that provides a declarative DSL for ultimate productivity!",
-    "license": "GPL-3.0-or-later",
-    "web": "https://github.com/V0idMatr1x/run_exe"
   },
   {
     "name": "romanim",
@@ -29114,14 +28678,14 @@
   },
   {
     "name": "nimdotenv",
-    "url": "https://github.com/wioenena-q/nim-dotenv",
+    "url": "https://github.com/wioenena/nim-dotenv",
     "method": "git",
     "tags": [
       "dotenv"
     ],
     "description": "Load local environment variables from .env files",
     "license": "MIT",
-    "web": "https://wioenena-q.github.io/nim-dotenv"
+    "web": "https://github.com/wioenena/nim-dotenv"
   },
   {
     "name": "cocktaildb",
@@ -29360,7 +28924,7 @@
   },
   {
     "name": "mouse",
-    "url": "https://github.com/hiikion/mouse",
+    "url": "https://github.com/Lohorunk/mouse",
     "method": "git",
     "tags": [
       "mouse",
@@ -29371,7 +28935,7 @@
     ],
     "description": "Mouse interactions in nim",
     "license": "MPL-2.0",
-    "web": "https://github.com/hiikion/mouse"
+    "web": "https://github.com/Lohorunk/mouse"
   },
   {
     "name": "autoderef",
@@ -29591,7 +29155,7 @@
   },
   {
     "name": "hangover",
-    "url": "https://github.com/bob16795/hangover",
+    "url": "https://github.com/prestosilver/Hangover",
     "method": "git",
     "tags": [
       "game",
@@ -29600,11 +29164,11 @@
     ],
     "description": "A game engine in Nim with an opengl backend",
     "license": "MIT",
-    "web": "https://github.com/bob16795/hangover"
+    "web": "https://github.com/prestosilver/Hangover"
   },
   {
     "name": "wttrin",
-    "url": "https://github.com/Infinitybeond1/wttrin",
+    "url": "https://github.com/sharflare/wttrin",
     "method": "git",
     "tags": [
       "weather",
@@ -29614,7 +29178,7 @@
     ],
     "description": "A library with functions to fetch weather data from wttr.in",
     "license": "GPL-3.0-or-later",
-    "web": "https://github.com/Infinitybeond1/wttrin"
+    "web": "https://github.com/sharflare/wttrin"
   },
   {
     "name": "nimiSlides",
@@ -29745,19 +29309,7 @@
   },
   {
     "name": "dye",
-    "url": "https://github.com/Infinitybeond1/dye",
-    "method": "git",
-    "tags": [
-      "image",
-      "cli",
-      "dye",
-      "colorize",
-      "color",
-      "palettes"
-    ],
-    "description": "An image colorizer",
-    "license": "GPL-3.0-or-later",
-    "web": "https://github.com/Infinitybeond1/dye"
+    "alias": "clutter"
   },
   {
     "name": "shellopt",
@@ -29800,7 +29352,7 @@
   },
   {
     "name": "trayx",
-    "url": "https://github.com/teob97/T-RayX",
+    "url": "https://github.com/matteobaratto/T-RayX",
     "method": "git",
     "tags": [
       "raytracing",
@@ -29808,7 +29360,7 @@
     ],
     "description": "Ray tracing",
     "license": "GPL3",
-    "web": "https://github.com/teob97/T-RayX"
+    "web": "https://github.com/matteobaratto/T-RayX"
   },
   {
     "name": "util",
@@ -29876,7 +29428,7 @@
   },
   {
     "name": "wayland",
-    "url": "https://github.com/j-james/nim-wayland",
+    "url": "https://github.com/omentic/nim-wayland",
     "method": "git",
     "tags": [
       "wayland",
@@ -29885,25 +29437,11 @@
     ],
     "description": "Nim bindings for Wayland",
     "license": "MIT",
-    "web": "https://github.com/j-james/nim-wayland"
-  },
-  {
-    "name": "wlroots",
-    "url": "https://github.com/j-james/nim-wlroots",
-    "method": "git",
-    "tags": [
-      "wayland",
-      "wlroots",
-      "wrapper",
-      "library"
-    ],
-    "description": "Nim bindings for wlroots",
-    "license": "MIT",
-    "web": "https://github.com/j-james/nim-wlroots"
+    "web": "https://github.com/omentic/nim-wayland"
   },
   {
     "name": "xkb",
-    "url": "https://github.com/j-james/nim-xkbcommon",
+    "url": "https://github.com/omentic/nim-xkbcommon",
     "method": "git",
     "tags": [
       "xkb",
@@ -29913,7 +29451,7 @@
     ],
     "description": "A light wrapper over xkbcommon",
     "license": "MIT",
-    "web": "https://github.com/j-james/nim-xkbcommon"
+    "web": "https://github.com/omentic/nim-xkbcommon"
   },
   {
     "name": "grAlg",
@@ -30011,21 +29549,6 @@
     "description": "A library and program for getting geomancy charts and figures.",
     "license": "Unlicense",
     "web": "https://github.com/VitorGoatman/geomancer"
-  },
-  {
-    "name": "NimNN",
-    "url": "https://github.com/amaank404/NimNN",
-    "method": "git",
-    "tags": [
-      "neural",
-      "networks",
-      "simulator",
-      "native",
-      "genetic"
-    ],
-    "description": "Neural Networks from scratch",
-    "license": "MIT",
-    "web": "https://github.com/amaank404/NimNN"
   },
   {
     "name": "simpleargs",
@@ -30255,7 +29778,7 @@
   },
   {
     "name": "tlv",
-    "url": "https://github.com/d4rckh/nim-tlv",
+    "url": "https://github.com/andreiverse/nim-tlv",
     "method": "git",
     "tags": [
       "tlv",
@@ -30265,7 +29788,7 @@
     ],
     "description": "Simplified TLV parsing for nim.",
     "license": "MIT",
-    "web": "https://github.com/d4rckh/nim-tlv"
+    "web": "https://github.com/andreiverse/nim-tlv"
   },
   {
     "name": "shiftfields",
@@ -30673,18 +30196,6 @@
     "web": "https://github.com/sls1005/nim-casting"
   },
   {
-    "name": "pigeon",
-    "url": "https://github.com/dizzyliam/pigeon",
-    "method": "git",
-    "tags": [
-      "webdev",
-      "api",
-      "HTTP"
-    ],
-    "description": "Define procedures on the server, call them from the browser.",
-    "license": "MIT"
-  },
-  {
     "name": "formatstr",
     "url": "https://github.com/guibar64/formatstr",
     "method": "git",
@@ -30722,22 +30233,6 @@
     "description": "LDAP client bindings",
     "license": "MIT",
     "web": "https://github.com/inv2004/nimldap"
-  },
-  {
-    "name": "sas",
-    "url": "https://github.com/xcodz-dot/sas",
-    "method": "git",
-    "tags": [
-      "emulator",
-      "cpu",
-      "architecture",
-      "toy",
-      "simulator",
-      "compiler"
-    ],
-    "description": "SAS compiler",
-    "license": "MIT",
-    "web": "https://github.com/xcodz-dot/sas"
   },
   {
     "name": "snekim",
@@ -30965,20 +30460,6 @@
     "web": "https://github.com/guzba/waterpark"
   },
   {
-    "name": "apt_brain",
-    "url": "https://github.com/genkaisoft/apt-brain",
-    "method": "git",
-    "tags": [
-      "apt",
-      "for",
-      "SHARP",
-      "Brain"
-    ],
-    "description": "apt for SHARP Brain",
-    "license": "GPL-3.0-or-later",
-    "web": "https://github.com/genkaisoft/apt-brain"
-  },
-  {
     "name": "db_connector",
     "url": "https://github.com/nim-lang/db_connector",
     "method": "git",
@@ -31162,7 +30643,7 @@
   },
   {
     "name": "bitables",
-    "url": "https://github.com/Retkid/bitables",
+    "url": "https://github.com/albassort/bitables",
     "method": "git",
     "tags": [
       "tables",
@@ -31170,7 +30651,7 @@
     ],
     "description": "bidirectional {maps, tables, dictionaries} in nim",
     "license": "MIT",
-    "web": "https://github.com/Retkid/bitables"
+    "web": "https://github.com/albassort/bitables"
   },
   {
     "name": "libpcap",
@@ -32027,7 +31508,7 @@
   },
   {
     "name": "palladian",
-    "url": "https://github.com/itsumura-h/nim-palladian",
+    "url": "https://github.com/dumblepy/nim-palladian",
     "method": "git",
     "tags": [
       "web",
@@ -32035,7 +31516,7 @@
     ],
     "description": "A Frontend Web Framework for Nim based on Preact",
     "license": "MIT",
-    "web": "https://github.com/itsumura-h/nim-palladian"
+    "web": "https://github.com/dumblepy/nim-palladian"
   },
   {
     "name": "sauer",
@@ -32699,7 +32180,7 @@
   },
   {
     "name": "chat_openai",
-    "url": "https://github.com/joshuajohncohen/chat_openai-nim",
+    "url": "https://github.com/jcEntity/chat_openai-nim",
     "method": "git",
     "tags": [
       "openai",
@@ -32713,7 +32194,7 @@
     ],
     "description": "A CLI for the Chat series of models provided by OpenAI",
     "license": "MIT",
-    "web": "https://github.com/joshuajohncohen/chat_openai-nim"
+    "web": "https://github.com/jcEntity/chat_openai-nim"
   },
   {
     "name": "nmostr",
@@ -32728,18 +32209,6 @@
     "license": "AGPL-3.0-only",
     "web": "https://github.com/Gruruya/nmostr",
     "doc": "https://gruruya.github.io/nmostr"
-  },
-  {
-    "name": "StripeKit",
-    "url": "https://github.com/vfehring/StripeKit",
-    "method": "git",
-    "tags": [
-      "payment-processor",
-      "stripe"
-    ],
-    "description": "Stripe API wrapper for Nim",
-    "license": "MIT",
-    "web": "https://github.com/vfehring/StripeKit"
   },
   {
     "name": "physfs_static",
@@ -33149,17 +32618,6 @@
     "web": "https://github.com/thisago/gtrends"
   },
   {
-    "name": "musicSort",
-    "url": "https://github.com/CarkWilkinson/musicSort",
-    "method": "git",
-    "tags": [
-      "music"
-    ],
-    "description": "A tool to sort your mp3 music files based on id3 metadata",
-    "license": "MIT",
-    "web": "https://github.com/CarkWilkinson/musicSort"
-  },
-  {
     "name": "DxLib",
     "url": "https://github.com/777shuang/DxLib",
     "method": "git",
@@ -33329,18 +32787,6 @@
     "description": "RNG for dummies in Nim",
     "license": "MIT",
     "web": "https://github.com/xTrayambak/librng"
-  },
-  {
-    "name": "nimautogui",
-    "url": "https://github.com/Cooperzilla/nimautogui",
-    "method": "git",
-    "tags": [
-      "library",
-      "winapi"
-    ],
-    "description": "Moving the mouse around in nim inspired by python's pyautogui. Windows Only",
-    "license": "GNU GENERAL PUBLIC LICENSE",
-    "web": "https://github.com/Cooperzilla/nimautogui"
   },
   {
     "name": "strophe",
@@ -33518,19 +32964,6 @@
     "description": "A library to quickly generate functions converting instances of type A to B",
     "license": "MIT",
     "web": "https://github.com/PhilippMDoerner/mapster"
-  },
-  {
-    "name": "namenumbersort",
-    "url": "https://github.com/amaank404/namenumbersort",
-    "method": "git",
-    "tags": [
-      "sorting",
-      "hybrid",
-      "cmp"
-    ],
-    "description": "Provides a system.cmp like function that can be used with std/algorithm.sort to smartly sort string sequences based on their contents rather than exact match",
-    "license": "MIT",
-    "web": "https://github.com/amaank404/namenumbersort"
   },
   {
     "name": "cflags",
@@ -33796,7 +33229,7 @@
   },
   {
     "name": "getprime",
-    "url": "https://github.com/xjzh123/getprime",
+    "url": "https://github.com/therebe4/getprime",
     "method": "git",
     "tags": [
       "math",
@@ -33805,7 +33238,7 @@
     ],
     "description": "Generate random prime numbers, and do prime number tests. Note: don't support prime numbers larger than approximately 3037000499 (sqrt(int.high)).",
     "license": "MIT",
-    "web": "https://github.com/xjzh123/getprime"
+    "web": "https://github.com/therebe4/getprime"
   },
   {
     "name": "bbcodim",
@@ -33976,7 +33409,7 @@
   },
   {
     "name": "clim",
-    "url": "https://github.com/xjzh123/clim",
+    "url": "https://github.com/therebe4/clim",
     "method": "git",
     "tags": [
       "cli",
@@ -33984,7 +33417,7 @@
     ],
     "description": "Yet another CLI option parser generator for Nim.",
     "license": "MIT",
-    "web": "https://github.com/xjzh123/clim"
+    "web": "https://github.com/therebe4/clim"
   },
   {
     "name": "htmlparser",
@@ -34015,18 +33448,18 @@
   },
   {
     "name": "astiife",
-    "url": "https://github.com/xjzh123/astiife",
+    "url": "https://github.com/therebe4/astiife",
     "method": "git",
     "tags": [
       "macros"
     ],
     "description": "AST IIFE for nim. Generate code with AST.",
     "license": "MIT",
-    "web": "https://github.com/xjzh123/astiife"
+    "web": "https://github.com/therebe4/astiife"
   },
   {
     "name": "noxen",
-    "url": "https://github.com/ptVoid/noxen",
+    "url": "https://github.com/safiworks/noxen",
     "method": "git",
     "tags": [
       "libary",
@@ -34040,7 +33473,7 @@
     ],
     "description": "highly customizable terminal boxes for nim!",
     "license": "MIT",
-    "web": "https://github.com/ptVoid/noxen"
+    "web": "https://github.com/safiworks/noxen"
   },
   {
     "name": "cap10",
@@ -34664,7 +34097,7 @@
   },
   {
     "name": "serde",
-    "url": "https://github.com/codex-storage/nim-json",
+    "url": "https://github.com/logos-storage/nim-serde",
     "method": "git",
     "tags": [
       "library",
@@ -34673,7 +34106,7 @@
     ],
     "description": "Easy-to-use serialization capabilities (currently json only), with a drop-in replacement for std/json.",
     "license": "MIT",
-    "web": "https://github.com/codex-storage/nim-json"
+    "web": "https://github.com/logos-storage/nim-serde"
   },
   {
     "name": "statsdaemon",
@@ -34788,7 +34221,7 @@
   },
   {
     "name": "pon2",
-    "url": "https://github.com/izumiya-keisuke/pon2",
+    "url": "https://github.com/24ik/pon2",
     "method": "git",
     "tags": [
       "puyopuyo",
@@ -34796,7 +34229,7 @@
     ],
     "description": "Puyo Puyo and Nazo Puyo Application",
     "license": "Apache-2.0",
-    "web": "https://github.com/izumiya-keisuke/pon2"
+    "web": "https://github.com/24ik/pon2"
   },
   {
     "name": "sat",
@@ -34901,7 +34334,7 @@
   },
   {
     "name": "pnimrp",
-    "url": "https://github.com/bloomingchad/pnimrp",
+    "url": "https://github.com/antonl-dev/pnimrp",
     "method": "git",
     "tags": [
       "radio",
@@ -34913,7 +34346,7 @@
     ],
     "description": "simple terminal radio station player in nim making life easier",
     "license": "GPL-3.0-or-later",
-    "web": "https://github.com/bloomingchad/pnimrp"
+    "web": "https://github.com/antonl-dev/pnimrp"
   },
   {
     "name": "expect",
@@ -35239,7 +34672,7 @@
   },
   {
     "name": "leveldbstatic",
-    "url": "https://github.com/codex-storage/nim-leveldb",
+    "url": "https://github.com/logos-storage/nim-leveldb",
     "method": "git",
     "tags": [
       "leveldb",
@@ -35250,7 +34683,7 @@
     ],
     "description": "Statically linked LevelDB wrapper for Nim",
     "license": "MIT",
-    "web": "https://github.com/codex-storage/nim-leveldb"
+    "web": "https://github.com/logos-storage/nim-leveldb"
   },
   {
     "name": "nimtk",
@@ -35713,7 +35146,7 @@
   },
   {
     "name": "nclap",
-    "url": "https://github.com/AinTEAsports/nclap",
+    "url": "https://github.com/aintea4/nclap",
     "method": "git",
     "tags": [
       "cli",
@@ -35722,7 +35155,7 @@
     ],
     "description": "A simple clap-like command line argument parser written in Nim",
     "license": "MIT",
-    "web": "https://github.com/AinTEAsports/nclap"
+    "web": "https://github.com/aintea4/nclap"
   },
   {
     "name": "turso-nim",
@@ -35840,7 +35273,7 @@
   },
   {
     "name": "fenstim",
-    "url": "https://github.com/CardealRusso/fenstim",
+    "url": "https://github.com/vaguinerg/fenstim",
     "method": "git",
     "tags": [
       "gui",
@@ -35849,7 +35282,7 @@
     ],
     "description": "The most minimal cross-platform GUI library - in Nim.",
     "license": "MIT",
-    "web": "https://github.com/CardealRusso/fenstim"
+    "web": "https://github.com/vaguinerg/fenstim"
   },
   {
     "name": "newt",
@@ -36019,7 +35452,7 @@
   },
   {
     "name": "nim_2048",
-    "url": "https://github.com/enkaito/nim_2048",
+    "url": "https://github.com/enklht/nim_2048",
     "method": "git",
     "tags": [
       "game",
@@ -36028,7 +35461,7 @@
     ],
     "description": "2048 game clone runs in your terminal, written in Nim",
     "license": "MIT",
-    "web": "https://github.com/enkaito/nim_2048"
+    "web": "https://github.com/enklht/nim_2048"
   },
   {
     "name": "rangex",
@@ -36067,19 +35500,6 @@
     "description": "Hot reloading for development of applications in Nim",
     "license": "GPLv3",
     "web": "https://github.com/navid-m/fox"
-  },
-  {
-    "name": "twim",
-    "url": "https://github.com/aspiring-aster/twim",
-    "method": "git",
-    "tags": [
-      "library",
-      "development",
-      "twitter"
-    ],
-    "description": "A X(Formally known as Twitter) API wrapper library for Nim",
-    "license": "MIT",
-    "web": "https://aspiring-aster.github.io/twim/"
   },
   {
     "name": "temple",
@@ -36274,7 +35694,7 @@
   },
   {
     "name": "steamworksgen",
-    "url": "https://github.com/bob16795/steamworksgen-nim",
+    "url": "https://github.com/prestosilver/steamworksgen-nim",
     "method": "git",
     "tags": [
       "steamworks",
@@ -36282,7 +35702,7 @@
     ],
     "description": "Autogenerated sanitized steamworks Binds",
     "license": "MIT",
-    "web": "https://github.com/bob16795/steamworksgen-nim"
+    "web": "https://github.com/prestosilver/steamworksgen-nim"
   },
   {
     "name": "ferrite",
@@ -36710,30 +36130,6 @@
     "description": "Simple wrapper to execute osproc.exec* commands with sudo.",
     "license": "BSD-3-Clause",
     "web": "https://github.com/vandot/nim-sudo"
-  },
-  {
-    "name": "darwinmetrics",
-    "url": "https://github.com/sm-moshi/darwinmetrics",
-    "method": "git",
-    "tags": [
-      "macos",
-      "nim",
-      "async",
-      "monitoring",
-      "api",
-      "metrics",
-      "cpu",
-      "memory",
-      "disk",
-      "processes",
-      "gpu",
-      "power",
-      "network",
-      "darwin"
-    ],
-    "description": "System metrics library for macOS (Darwin) written in pure Nim — CPU, memory, disk, processes, and more.",
-    "license": "MIT",
-    "web": "https://github.com/sm-moshi/darwinmetrics"
   },
   {
     "name": "libdatachannel",
@@ -37230,7 +36626,7 @@
   },
   {
     "name": "morsecode",
-    "url": "https://github.com/nemuelw/morsecode",
+    "url": "https://github.com/n3mu3lw/morsecode",
     "method": "git",
     "tags": [
       "morse",
@@ -37245,11 +36641,11 @@
     ],
     "description": "Encode and decode text using standard international Morse code",
     "license": "GPL-3.0-or-later",
-    "web": "https://github.com/nemuelw/morsecode"
+    "web": "https://github.com/n3mu3lw/morsecode"
   },
   {
     "name": "tpdne",
-    "url": "https://github.com/nemuelw/tpdne",
+    "url": "https://github.com/n3mu3lw/tpdne",
     "method": "git",
     "tags": [
       "thispersondoesnotexist",
@@ -37263,7 +36659,7 @@
     ],
     "description": "Fetch and optionally save AI-generated faces from thispersondoesnotexist.com",
     "license": "MIT",
-    "web": "https://github.com/nemuelw/tpdne"
+    "web": "https://github.com/n3mu3lw/tpdne"
   },
   {
     "name": "sdl3_nim",
@@ -37285,7 +36681,7 @@
   },
   {
     "name": "ukpolice",
-    "url": "https://github.com/nemuelw/ukpolice",
+    "url": "https://github.com/n3mu3lw/ukpolice",
     "method": "git",
     "tags": [
       "ukpolice",
@@ -37300,7 +36696,7 @@
     ],
     "description": "Nim wrapper for the UK Police Data API",
     "license": "MIT",
-    "web": "https://github.com/nemuelw/ukpolice"
+    "web": "https://github.com/n3mu3lw/ukpolice"
   },
   {
     "name": "ada",
@@ -37365,7 +36761,7 @@
   },
   {
     "name": "agify",
-    "url": "https://github.com/nemuelw/nim-agify",
+    "url": "https://github.com/n3mu3lw/nim-agify",
     "method": "git",
     "tags": [
       "agify",
@@ -37382,11 +36778,11 @@
     ],
     "description": "Nim wrapper for the Agify.io API",
     "license": "GPL-3.0-only",
-    "web": "https://github.com/nemuelw/nim-agify"
+    "web": "https://github.com/n3mu3lw/nim-agify"
   },
   {
     "name": "genderize",
-    "url": "https://github.com/nemuelw/genderize",
+    "url": "https://github.com/n3mu3lw/genderize",
     "method": "git",
     "tags": [
       "genderize",
@@ -37403,11 +36799,11 @@
     ],
     "description": "Nim wrapper for the Genderize.io API",
     "license": "GPL-3.0-only",
-    "web": "https://github.com/nemuelw/genderize"
+    "web": "https://github.com/n3mu3lw/genderize"
   },
   {
     "name": "nationalize",
-    "url": "https://github.com/nemuelw/nationalize",
+    "url": "https://github.com/n3mu3lw/nationalize",
     "method": "git",
     "tags": [
       "nationalize",
@@ -37424,7 +36820,7 @@
     ],
     "description": "Nim wrapper for the Nationalize.io API",
     "license": "GPL-3.0-only",
-    "web": "https://github.com/nemuelw/nationalize"
+    "web": "https://github.com/n3mu3lw/nationalize"
   },
   {
     "name": "seance",
@@ -37466,7 +36862,7 @@
   },
   {
     "name": "myip",
-    "url": "https://github.com/nemuelw/myip",
+    "url": "https://github.com/n3mu3lw/myip",
     "method": "git",
     "tags": [
       "myip",
@@ -37483,7 +36879,7 @@
     ],
     "description": "Nim client for the MyIP (https://my-ip.io) API",
     "license": "GPL-3.0-only",
-    "web": "https://github.com/nemuelw/myip"
+    "web": "https://github.com/n3mu3lw/myip"
   },
   {
     "name": "nife",
@@ -37915,25 +37311,6 @@
     "web": "https://github.com/nervecenter/easyargs"
   },
   {
-    "name": "cipherlib",
-    "url": "https://github.com/ph4mished/cipherlib",
-    "method": "git",
-    "tags": [
-      "ciphers",
-      "encode",
-      "decode",
-      "caesar",
-      "rot13",
-      "rot47",
-      "vigenere",
-      "morse",
-      "bacon"
-    ],
-    "description": "A collection of classical cipher and encoding algorithms including Caesar, ROT13, ROT47, Vigenere, Morse code and other implementations in one library for educational and practical use",
-    "license": "MIT",
-    "web": "https://github.com/ph4mished/cipherlib"
-  },
-  {
     "name": "uctl",
     "url": "https://github.com/litlighilit/uctl",
     "method": "git",
@@ -38277,21 +37654,6 @@
     "description": "Pure Nim async client for Valkey (Redis-compatible database), forked from nim-lang/redis",
     "license": "MIT",
     "web": "https://github.com/pshankinclarke/valkey-nim"
-  },
-  {
-    "name": "nimpacket",
-    "url": "https://github.com/0x57Origin/NimPacket",
-    "method": "git",
-    "tags": [
-      "networking",
-      "packets",
-      "security",
-      "raw-sockets",
-      "protocols"
-    ],
-    "description": "Low-level packet crafting and raw socket networking library for Nim",
-    "license": "MIT",
-    "web": "https://nim-packet-website.vercel.app"
   },
   {
     "name": "nimkdl",
@@ -42357,21 +41719,6 @@
     "web": "https://github.com/Niminem/cursorsdk"
   },
   {
-    "name": "kavel",
-    "url": "https://github.com/hanshs474/kavel-nim",
-    "method": "git",
-    "tags": [
-      "ai",
-      "image",
-      "image-generation",
-      "api-client",
-      "http"
-    ],
-    "description": "Generate AI images from Nim with no API key and no account (Kavel AI client)",
-    "license": "MIT",
-    "web": "https://www.kavel.ai"
-  },
-  {
     "name": "finz",
     "url": "https://github.com/capocasa/finz",
     "method": "git",
@@ -43057,20 +42404,6 @@
     "web": "https://github.com/nimbase/buffalo"
   },
   {
-    "name": "freeimagetovideo",
-    "url": "https://github.com/hanshs474/fitv-nim",
-    "method": "git",
-    "tags": [
-      "ai",
-      "video",
-      "api",
-      "sdk"
-    ],
-    "description": "Official Nim SDK for Free Image to Video (freeimagetovideo.ai), AI text-to-video and image-to-video with sound.",
-    "license": "MIT",
-    "web": "https://freeimagetovideo.ai/?utm_source=nimble&utm_medium=package"
-  },
-  {
     "name": "ogimage",
     "url": "https://github.com/nimbase/ogimage",
     "method": "git",
@@ -43087,34 +42420,6 @@
     "description": "Pure-Nim OpenGraph image generator on top of nvg",
     "license": "MIT",
     "web": "https://github.com/nimbase/ogimage"
-  },
-  {
-    "name": "movoa",
-    "url": "https://github.com/hanshs474/movoa-nim",
-    "method": "git",
-    "tags": [
-      "ai",
-      "video",
-      "api",
-      "sdk"
-    ],
-    "description": "Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Official Nim SDK for Movoa (movoa.ai).",
-    "license": "MIT",
-    "web": "https://movoa.ai/"
-  },
-  {
-    "name": "veida",
-    "url": "https://github.com/hanshs474/veida-nim",
-    "method": "git",
-    "tags": [
-      "ai",
-      "image",
-      "api",
-      "sdk"
-    ],
-    "description": "Official Nim SDK for Veida AI (veida.ai), unlimited free AI image generator.",
-    "license": "MIT",
-    "web": "https://veida.ai/"
   },
   {
     "name": "nimdiff",
@@ -43143,37 +42448,6 @@
     "description": "gitignore-respecting directory walker (ripgrep-style semantics, Nim-ish API)",
     "license": "MIT",
     "web": "https://github.com/capocasa/nimignore"
-  },
-  {
-    "name": "emaki",
-    "url": "https://github.com/hanshs474/emaki-nim",
-    "method": "git",
-    "tags": [
-      "ai",
-      "video",
-      "api",
-      "client",
-      "sdk"
-    ],
-    "description": "Nim SDK for Emaki (emaki.ai) — Japanese-language Seedance 2.5 & 2.0 AI video generator.",
-    "license": "MIT",
-    "web": "https://emaki.ai/"
-  },
-  {
-    "name": "aigifmaker",
-    "url": "https://github.com/hanshs474/aigifmaker-nim",
-    "method": "git",
-    "tags": [
-      "ai",
-      "gif",
-      "animation",
-      "api",
-      "client",
-      "sdk"
-    ],
-    "description": "Nim SDK for AI GIF Maker (aigifmaker.ai) — native AI GIF generation from text without video conversion.",
-    "license": "MIT",
-    "web": "https://aigifmaker.ai/"
   },
   {
     "name": "proptest",
