@@ -43144,6 +43144,6 @@
     ],
     "description": "Nim client for the Verdictan gateway and control-plane API",
     "license": "MIT",
-    "web": "https://github.com/verdictan/sdk"
+    "web": "https://verdictan.com/docs/api/"
   }
 ]
