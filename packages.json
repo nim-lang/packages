@@ -43004,21 +43004,25 @@
   },
   {
     "name": "shapeshifter-nim",
-    "url": "https://github.com/emilianomsilva/shapeshifter-nim",
+    "alias": "wisp"
+  },
+  {
+    "name": "wisp",
+    "url": "https://github.com/emilianomsilva/wisp",
     "method": "git",
     "tags": [
       "gui",
       "ui",
       "widgets",
-      "html",
-      "css",
+      "nimony",
       "opengl",
-      "desktop",
-      "wasm"
+      "vulkan",
+      "wayland",
+      "desktop"
     ],
-    "description": "Build-time HTML/CSS to native desktop UI compiler and pure-Nim 2D/3D engine (Chrome CDP extractor, Flutter-style widgets, OpenGL/Wayland/X11, wasm32 engine). Zero dependencies.",
+    "description": "Native compiled GUI library for Nimony (Nim 3) 6.0.0+: declarative widgets, constraint layout, UTF-8 text, OpenGL/Vulkan/CPU 2D/3D rendering over Wayland, X11, Win32 and Cocoa. Zero SDL2.",
     "license": "MIT",
-    "web": "https://github.com/emilianomsilva/shapeshifter-nim"
+    "web": "https://github.com/emilianomsilva/wisp"
   },
   {
     "name": "saezh",
