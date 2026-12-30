@@ -43243,5 +43243,18 @@
     "description": "An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values",
     "license": "MIT",
     "web": "https://pietroppeter.github.io/narry/"
+  },
+  {
+    "name": "verdictan",
+    "url": "https://github.com/verdictan/sdk?subdir=nim",
+    "method": "git",
+    "tags": [
+      "api",
+      "client",
+      "http"
+    ],
+    "description": "Nim client for the Verdictan gateway and control-plane API",
+    "license": "MIT",
+    "web": "https://verdictan.com/docs/api/"
   }
 ]
