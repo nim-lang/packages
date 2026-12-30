@@ -10649,6 +10649,22 @@
     "web": "https://github.com/enthus1ast/nimDbg"
   },
   {
+    "name": "intflags",
+    "url": "https://github.com/nim-meta/intflags",
+    "method": "git",
+    "tags": [
+      "enum",
+      "library",
+      "pure",
+      "macros",
+      "metaprogramming"
+    ],
+    "description": "sugar to generate intflag enum as well as operations",
+    "license": "MIT",
+    "url": "https://github.com/nim-meta/intflags",
+    "doc": "https://nim-meta.github.io/intflags"
+  },
+  {
     "name": "pylib",
     "url": "https://github.com/nimpylib/nimpylib",
     "method": "git",
@@ -10717,6 +10733,20 @@
     "doc": "https://autoconf-sugars.nimpylib.org"
   },
   {
+    "name": "errno",
+    "url": "https://github.com/nimpylib/errno",
+    "method": "git",
+    "tags": [
+      "errorcode",
+      "errno",
+      "statuscode"
+    ],
+    "description": "errno library like that in Python's stdlib",
+    "license": "MIT",
+    "web": "https://github.com/nimpylib/errno",
+    "doc": "https://errno.nimpylib.org"
+  },
+  {
     "name": "handy_sugars",
     "url": "https://github.com/nimpylib/handy_sugars",
     "method": "git",
@@ -10760,6 +10790,79 @@
     "license": "MIT",
     "web": "https://github.com/nimpylib/nimpatch",
     "doc": "https://nimpatch.nimpylib.org"
+  },
+  {
+    "name": "pysimperr",
+    "url": "https://github.com/nimpylib/pysimperr",
+    "method": "git",
+    "tags": [
+      "exceptions",
+      "python",
+      "stdlib"
+    ],
+    "description": "Simple error(exception) types like Python's in pure Nim",
+    "license": "MIT",
+    "web": "https://github.com/nimpylib/pysimperr",
+    "doc": "https://pysimperr.nimpylib.org"
+  },
+  {
+    "name": "since_version",
+    "url": "https://github.com/nimpylib/since_version",
+    "method": "git",
+    "tags": [
+      "version",
+      "versioning",
+      "documentation",
+      "docs"
+    ],
+    "description": "like {.since.} in std/sugar but for custom versions and is nimdoc friendly",
+    "license": "MIT",
+    "web": "https://github.com/nimpylib/since_version",
+    "doc": "https://since-version.nimpylib.org"
+  },
+  {
+    "name": "translateEscape",
+    "url": "https://github.com/nimpylib/translateEscape",
+    "method": "git",
+    "tags": [
+      "string",
+      "escape-sequences",
+      "unicode",
+      "parsing"
+    ],
+    "description": "A escape-character translator for string literals, in Python format",
+    "license": "MIT",
+    "web": "https://github.com/nimpylib/translateEscape",
+    "doc": "https://translateEscape.nimpylib.org"
+  },
+  {
+    "name": "unicode_case",
+    "url": "https://github.com/nimpylib/unicode_case",
+    "method": "git",
+    "tags": [
+      "unicode",
+      "unicodedata",
+      "text",
+      "case-conversion"
+    ],
+    "description": "routines of unicode case like casefold",
+    "license": "MIT",
+    "web": "https://github.com/nimpylib/unicode_case",
+    "doc": "https://unicode-case.nimpylib.org"
+  },
+  {
+    "name": "unicode_space_decimal",
+    "url": "https://github.com/nimpylib/unicode_space_decimal",
+    "method": "git",
+    "tags": [
+      "unicode",
+      "unicodedata",
+      "text"
+    ],
+    "description": "part of unicodedata, for spaces and decimals",
+    "license": "MIT",
+    "web": "https://github.com/nimpylib/unicode_space_decimal",
+    "doc": "https://unicode-space-decimal.nimpylib.org"
   },
   {
     "name": "wasm_backend",
