@@ -43147,5 +43147,21 @@
     "description": "An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values",
     "license": "MIT",
     "web": "https://pietroppeter.github.io/narry/"
+  },
+  {
+    "name": "grades_reviews",
+    "url": "https://github.com/smart-sites/grades-nim",
+    "method": "git",
+    "tags": [
+      "grades",
+      "reviews",
+      "review-management",
+      "api",
+      "client",
+      "rest"
+    ],
+    "description": "Client for the Grades.com Reviews API: list businesses, list and search reviews, review summaries, reply drafts and review requests",
+    "license": "MIT",
+    "web": "https://github.com/smart-sites/grades-nim"
   }
 ]
