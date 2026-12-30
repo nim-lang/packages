@@ -5863,6 +5863,23 @@
     "doc": "https://titanomachy.github.io/Metronome/metronome.html"
   },
   {
+    "name": "metronome_web",
+    "url": "https://github.com/titanomachy/Metronome-Web",
+    "method": "git",
+    "tags": [
+      "metronome",
+      "web",
+      "dashboard",
+      "scheduler",
+      "cron",
+      "workflows",
+      "linux"
+    ],
+    "description": "Linux web dashboard for scheduling shell commands, building workflows, and monitoring job runs with Metronome.",
+    "license": "MIT",
+    "web": "https://github.com/titanomachy/Metronome-Web"
+  },
+  {
     "name": "base62",
     "url": "https://github.com/singularperturbation/base62-encode",
     "method": "git",
