@@ -43289,5 +43289,23 @@
     "description": "A small English voice that speaks offline: text to speech in 254 KB, voice included",
     "license": "Apache-2.0",
     "web": "https://github.com/kantiai/kanti-tts-nim"
+  },
+  {
+    "name": "TextProcessing",
+    "url": "https://github.com/Balans097/TextProcessing",
+    "method": "git",
+    "tags": [
+      "text",
+      "text-processing",
+      "fb2",
+      "epub",
+      "docx",
+      "pdf",
+      "extraction",
+      "search"
+    ],
+    "description": "Text extraction and processing for books and office documents (English, Belarusian, Russian)",
+    "license": "MIT",
+    "web": "https://github.com/Balans097/TextProcessing"
   }
 ]
