@@ -43307,5 +43307,20 @@
     "description": "Text extraction and processing for books and office documents (English, Belarusian, Russian)",
     "license": "MIT",
     "web": "https://github.com/Balans097/TextProcessing"
+  },
+  {
+    "name": "wood_lathe_ref",
+    "url": "https://github.com/stankotorgm-creator/wood-lathe-ref",
+    "method": "git",
+    "tags": [
+      "woodworking",
+      "lathe",
+      "reference",
+      "dataset",
+      "engineering"
+    ],
+    "description": "Open typed reference tables for woodturning lathes: spindle thread standards, Morse tapers, swing/bed classes, and safe RPM bands",
+    "license": "MIT",
+    "web": "https://stankotorg.ru/spravochnik-derevo-tokarnye.htm"
   }
 ]
