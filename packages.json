@@ -3,7 +3,14 @@
     "name": "loadline",
     "url": "https://github.com/mrichman/loadline",
     "method": "git",
-    "tags": ["app", "desktop", "system-monitor", "webview", "tui", "prometheus"],
+    "tags": [
+      "app",
+      "desktop",
+      "system-monitor",
+      "webview",
+      "tui",
+      "prometheus"
+    ],
     "description": "Cross-platform system monitor: Nim + native web view (~1 MB binary), with TUI and Prometheus modes",
     "license": "MIT",
     "web": "https://github.com/mrichman/loadline"
@@ -10696,7 +10703,6 @@
     ],
     "description": "sugar to generate intflag enum as well as operations",
     "license": "MIT",
-    "url": "https://github.com/nim-meta/intflags",
     "doc": "https://nim-meta.github.io/intflags"
   },
   {
@@ -43307,5 +43313,20 @@
     "description": "Text extraction and processing for books and office documents (English, Belarusian, Russian)",
     "license": "MIT",
     "web": "https://github.com/Balans097/TextProcessing"
+  },
+  {
+    "name": "eponym",
+    "url": "https://gitlab.com/abeppu/eponym",
+    "method": "git",
+    "tags": [
+      "dependent",
+      "type",
+      "macro",
+      "proof",
+      "DSL"
+    ],
+    "description": "Eponym: a dependently-typed language elaborator in Nim",
+    "license": "MIT",
+    "web": "https://gitlab.com/abeppu/eponym"
   }
 ]
